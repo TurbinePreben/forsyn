@@ -1,0 +1,14 @@
+{
+  "name": "Forsyn og opslag i elregler",
+  "short_name": "Elregler",
+  "description": "Forsyn af boligens elinstallation efter reglerne på udførelsestidspunktet.",
+  "lang": "da",
+  "start_url": "./#/start",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f7",
+  "theme_color": "#0f5e6e",
+  "icons": [
+    { "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

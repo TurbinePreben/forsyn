@@ -1,0 +1,667 @@
+{
+  "emne": "beskyttelsesleder",
+  "navn": "Beskyttelsesleder (PE)",
+  "regler": [
+    {
+      "id": "pe-bolig@1994-nyere",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "12",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "beboelsesrum"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFra": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "Virksom PE til alle stikkontakter og andre tilslutningssteder i boligen.",
+      "tjek": "Adskil stikprøver; mål kontinuitet til jordklemme.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.2 punkt (12)",
+          "side": 37
+        }
+      ],
+      "noter": "Før 1.4.1994 var der ikke et ubetinget krav om PE til alle tilslutningssteder i beboelsesrum (HB 6.5, IR-eksemplet s. 26)."
+    },
+    {
+      "id": "pe-bolig@1994-aeldre",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "12",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "beboelsesrum"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFoer": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "Bolig opført før 1.4.1975: PE må udelades i den del af installationen der er inde i boligen (afsnit 6 og 1993: ved HPFI-beskyttelse). Ikke i garage, carport, udhus og det fri.",
+      "tjek": "Er der ingen PE: kontrollér at gruppen er HPFI-beskyttet.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.2 punkt (12)",
+          "side": 37
+        },
+        {
+          "dokument": "AFS6",
+          "henvisning": "801.471.2, nr. 2",
+          "side": 344
+        },
+        {
+          "dokument": "EI1993",
+          "henvisning": "801-kapitlet (HPFI-beskyttelse i boliger opført før 1. april 1975)",
+          "side": 243
+        }
+      ],
+      "noter": "Gælder ikke stikkontakter med pindjord/sidejord (BEK 693/2008, afsnit 6C)."
+    },
+    {
+      "id": "pe-bolig@2019",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "12",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "beboelsesrum",
+        "sekundaert",
+        "koekken",
+        "bad",
+        "bryggers",
+        "sauna",
+        "svoemmebassin"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Virksom PE til stikkontakter og tilslutningssteder. Ved udvidelse/ændring af højst 2 tilslutningssteder i installation uden PE må PE udelades (kun hvor der ikke i forvejen er PE-krav, og med RCD 30 mA). Ved flere end 2 skal PE fremføres. Undtagelsen for boliger før 1975 gælder ikke længere.",
+      "tjek": "Tæl nye tilslutningssteder i udvidelsen; adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.2 punkt (12); tilsvarende (17), (23), (29), (36), (54), (68)",
+          "side": 37
+        },
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 63",
+          "side": 7
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-sekundaert@1979",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "17",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "sekundaert"
+      ],
+      "gyldigFra": "1979-01-01",
+      "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "PE fremført til stikkontakter og tilslutningssteder i garager og carporte.",
+      "tjek": "Gælder garager/carporte; adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.3 punkt (17)",
+          "side": 39
+        }
+      ],
+      "noter": "Håndbogen angiver ikke krav for øvrige sekundære rum før 1.4.1994."
+    },
+    {
+      "id": "pe-sekundaert@1994",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "17",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "sekundaert"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Virksom PE til stikkontakter og tilslutningssteder. Bolig før 1975: PE må kun udelades inde i selve boligen – aldrig i garage, carport, udhus eller det fri.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.3 punkt (17)",
+          "side": 39
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-koekken@1975-nyere",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "23",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "koekken"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFra": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "PE fremført til stikkontakter og tilslutningssteder i køkken, kogeniche og grovkøkken.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.4 punkt (23)",
+          "side": 42
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-koekken@1975-aeldre",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "23",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "koekken"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFoer": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "Bolig opført før 1.4.1975: PE må udelades inde i boligen (tilladelsen gælder til 30.6.2019).",
+      "tjek": "Uden PE: kontrollér HPFI-beskyttelse.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.4 punkt (23)",
+          "side": 42
+        },
+        {
+          "dokument": "AFS6",
+          "henvisning": "801.471.2, nr. 2",
+          "side": 344
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-bad@1975",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "29",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "bad",
+        "svoemmebassin"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "1978-12-31",
+      "tilbagevirkende": false,
+      "krav": "PE til stikkontakter og til klasse I-apparater lavere end 2,2 m over gulv.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.5 punkt (29)",
+          "side": 45
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.12 punkt (68)",
+          "side": 64
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-bad@1979",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "29",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "bad",
+        "svoemmebassin"
+      ],
+      "gyldigFra": "1979-01-01",
+      "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "PE til stikkontakter og alle klasse I-brugsgenstande.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.5 punkt (29)",
+          "side": 45
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.12 punkt (68)",
+          "side": 64
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-bad@1994",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "29",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "bad",
+        "svoemmebassin"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "PE til stikkontakter, klasse I-brugsgenstande og alle andre tilslutningssteder.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.5 punkt (29)",
+          "side": 45
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.12 punkt (68)",
+          "side": 64
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-bryggers@1975-nyere",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "36",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "bryggers"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFra": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "PE fremført til stikkontakter og tilslutningssteder i bryggers.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.6 punkt (36)",
+          "side": 51
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-bryggers@1975-aeldre",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "36",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "bryggers"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFoer": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "Bolig opført før 1.4.1975: PE må udelades inde i boligen.",
+      "tjek": "Uden PE: kontrollér HPFI-beskyttelse.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.6 punkt (36)",
+          "side": 51
+        },
+        {
+          "dokument": "AFS6",
+          "henvisning": "801.471.2, nr. 2",
+          "side": 344
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-sauna@1979-nyere",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "54",
+      "spoergsmaal": "Virksom PE til tilslutningssteder?",
+      "rumTyper": [
+        "sauna"
+      ],
+      "gyldigFra": "1979-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFra": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "PE fremført til tilslutningssteder og klasse I-brugsgenstande i sauna.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.9 punkt (54)",
+          "side": 58
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-sauna@1979-aeldre",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "54",
+      "spoergsmaal": "Virksom PE til tilslutningssteder?",
+      "rumTyper": [
+        "sauna"
+      ],
+      "gyldigFra": "1979-04-01",
+      "gyldigTil": "2019-06-30",
+      "betingelser": {
+        "boligOpfoertFoer": "1975-04-01"
+      },
+      "tilbagevirkende": false,
+      "krav": "Bolig opført før 1.4.1975: PE må udelades inde i boligen (installationer udført til 30.6.2019).",
+      "tjek": "Uden PE: kontrollér HPFI-beskyttelse.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.9 punkt (54)",
+          "side": 59
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-udenpaa@1979",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "49",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "udenpaa"
+      ],
+      "gyldigFra": "1979-01-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "PE til nye stikkontakter og tilslutningssteder – også uden på boligen. Undtagelse: højst 2 uden PE, forsynet fra boligens installation fra før 1.4.1975 uden PE.",
+      "tjek": "Adskil og mål; tæl evt. undtagne tilslutningssteder.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.8 punkt (49)",
+          "side": 57
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-udenpaa@2019",
+      "tjekpunkt": "pe-tilslutningssteder",
+      "punkt": "49",
+      "spoergsmaal": "Virksom PE til stikkontakter og tilslutningssteder?",
+      "rumTyper": [
+        "udenpaa"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Virksom PE, undtagen ved fast tilsluttet klasse II eller SELV. Højst 2 nye uden PE i installation uden PE; flere end 2 kræver PE.",
+      "tjek": "Adskil og mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.8 punkt (49)",
+          "side": 57
+        },
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 63",
+          "side": 7
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "klasse1-udenpaa@1979",
+      "tjekpunkt": "klasse1-pe",
+      "punkt": "50",
+      "spoergsmaal": "Klasse I-materiel tilsluttet PE?",
+      "rumTyper": [
+        "udenpaa"
+      ],
+      "gyldigFra": "1979-01-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Stationære klasse I-brugsgenstande forbundet til PE. Undtagelse: højst 2 tilslutningssteder (fx lamper) uden PE fra boliginstallation fra før 1.4.1975 uden PE.",
+      "tjek": "Se om udendørs lamper/apparater af metal har PE tilsluttet.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.8 punkt (50)",
+          "side": 57
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "klasse1-pe@1980",
+      "tjekpunkt": "klasse1-pe",
+      "punkt": "26",
+      "spoergsmaal": "Faste klasse I-brugsgenstande tilsluttet PE?",
+      "rumTyper": [
+        "koekken",
+        "bad",
+        "bryggers"
+      ],
+      "gyldigFra": "1980-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Klasse I-brugsgenstande (fastmonterede og stationære) tilsluttet PE.",
+      "tjek": "Se efter PE ved emhætte, komfur, varmtvandsbeholder, lamper af metal m.m.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.4 punkt (26)",
+          "side": 44
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.5 punkt (32)",
+          "side": 47
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.6 punkt (39)",
+          "side": 53
+        }
+      ],
+      "noter": "Punkt (62) Elvarme siger 1. januar 1980 for samme rum – konflikt noteret i docs/huller.md."
+    },
+    {
+      "id": "jordede-stik-uden-pe@2009",
+      "tjekpunkt": "jordede-stik-uden-pe",
+      "punkt": "12",
+      "spoergsmaal": "Har stikkontakter med jord virksom PE?",
+      "rumTyper": [
+        "beboelsesrum",
+        "sekundaert",
+        "koekken",
+        "bad",
+        "bryggers",
+        "udenpaa",
+        "elvarme",
+        "svoemmebassin"
+      ],
+      "gyldigFra": "2009-03-01",
+      "gyldigTil": "2017-06-30",
+      "tilbagevirkende": false,
+      "krav": "Stikkontakter med jordkontakt, der er sat op efter 28.2.2009, skal være tilsluttet virksom PE.",
+      "tjek": "Mål PE i jordede stikkontakter, der er nye eller udskiftet efter 28.2.2009.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.2 punkt (12)",
+          "side": 37
+        }
+      ],
+      "noter": "Før 1.3.2009 måtte jordede stikkontakter sidde uden virksom PE i installationer udført før 1.3.1994 uden PE-krav (HB punkt 12 m.fl.). Det spørges der derfor ikke om for ældre dele."
+    },
+    {
+      "id": "jordede-stik-uden-pe@2017",
+      "tjekpunkt": "jordede-stik-uden-pe",
+      "punkt": "12",
+      "spoergsmaal": "Har stikkontakter med jord virksom PE?",
+      "rumTyper": [
+        "beboelsesrum",
+        "sekundaert",
+        "koekken",
+        "bad",
+        "bryggers",
+        "udenpaa",
+        "elvarme",
+        "svoemmebassin"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Stikkontakter med jordkontakt i en udvidelse eller ændring skal tilsluttes virksom PE.",
+      "tjek": "Mål PE-forbindelse i nye/udskiftede jordede stikkontakter.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 64",
+          "side": 7
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.2 punkt (12)",
+          "side": 37
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-elvarme@1975",
+      "tjekpunkt": "pe-elvarme",
+      "punkt": "62",
+      "spoergsmaal": "Er elvarme-brugsgenstande forbundet til virksom beskyttelsesleder?",
+      "rumTyper": [
+        "elvarme"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "1979-12-31",
+      "tilbagevirkende": false,
+      "krav": "I badeværelser: PE til stikkontakter og klasse I-brugsgenstande under 2,2 m.",
+      "tjek": "Se PE ved elradiator/håndklædetørrer i bad.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.11 punkt (62)",
+          "side": 60
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-elvarme@1980",
+      "tjekpunkt": "pe-elvarme",
+      "punkt": "62",
+      "spoergsmaal": "Er elvarme-brugsgenstande forbundet til virksom beskyttelsesleder?",
+      "rumTyper": [
+        "elvarme"
+      ],
+      "gyldigFra": "1980-01-01",
+      "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Klasse I-brugsgenstande tilsluttet PE i bryggers, køkken og badeværelse.",
+      "tjek": "Se PE ved elvarme i disse rum.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.11 punkt (62)",
+          "side": 60
+        }
+      ],
+      "noter": "Håndbogen ændrede i 2021 årstallet fra 1979 til 1980 (HB s. 2)."
+    },
+    {
+      "id": "pe-elvarme@1994",
+      "tjekpunkt": "pe-elvarme",
+      "punkt": "62",
+      "spoergsmaal": "Er elvarme-brugsgenstande forbundet til virksom beskyttelsesleder?",
+      "rumTyper": [
+        "elvarme"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Fastmonterede og stationære klasse I-brugsgenstande generelt tilsluttet PE.",
+      "tjek": "Se PE ved al fast elvarme af klasse I.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.11 punkt (62)",
+          "side": 60
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-indbygning@1994",
+      "tjekpunkt": "pe-indbygning",
+      "punkt": "75",
+      "spoergsmaal": "Virksom PE til armaturer/tilslutningssteder?",
+      "rumTyper": [
+        "indbygning"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "PE fremført til tilslutningssteder, undtagen fast tilsluttet klasse II eller SELV. Klasse I-armaturer skal have PE.",
+      "tjek": "Tag et armatur ned og se PE.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.13 punkt (75)",
+          "side": 67
+        }
+      ],
+      "noter": ""
+    }
+  ]
+}

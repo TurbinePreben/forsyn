@@ -1,0 +1,16 @@
+{
+  "_beskrivelse": "Katalog over kildedokumenter. Regler henviser til 'id'. Sidetal i reglerne er PDF-sidetal.",
+  "kilder": [
+    { "id": "HB", "kort": "Håndbog for elsyn", "titel": "Håndbog for autoriserede elinstallatørvirksomheder, der udarbejder elinstallationsrapporter, version 20 (opdateret 4. juni 2026), Erhvervsstyrelsen", "offentlig": true, "maaCiteres": false },
+    { "id": "BEK1082", "kort": "BEK 1082/2016", "titel": "Bekendtgørelse nr. 1082 af 12. juli 2016 om sikkerhed for udførelse og drift af elektriske installationer", "offentlig": true, "maaCiteres": true },
+    { "id": "BEK639", "kort": "BEK 639/2017", "titel": "Bekendtgørelse nr. 639 af 2. juni 2017 om ændring af BEK 1082/2016", "offentlig": true, "maaCiteres": true },
+    { "id": "AFS6", "kort": "Afsnit 6 (2001)", "titel": "Stærkstrømsbekendtgørelsen afsnit 6, Elektriske installationer, 1. udgave (gyldig fra 1. juli 2001)", "offentlig": true, "maaCiteres": true },
+    { "id": "BEK693", "kort": "BEK 693/2008", "titel": "Bekendtgørelse nr. 693 af 27. juni 2008 om ændring af stærkstrømsbekendtgørelsen, afsnit 6 (stikpropper og stikkontakter)", "offentlig": true, "maaCiteres": true },
+    { "id": "AFS6C", "kort": "Afsnit 6C (BEK 1041/2011)", "titel": "Bekendtgørelse nr. 1041 af 10. november 2011 om stærkstrømsbekendtgørelsen, afsnit 6C", "offentlig": true, "maaCiteres": true },
+    { "id": "AFS6D", "kort": "Afsnit 6D (BEK 1154/2010)", "titel": "Bekendtgørelse nr. 1154 af 6. oktober 2010 om stærkstrøm afsnit 6D vedr. installationsstikforbindelser", "offentlig": true, "maaCiteres": true },
+    { "id": "EI1993", "kort": "Elektriske installationer 1993", "titel": "Stærkstrømsbekendtgørelsen, Elektriske installationer 1993, 1. udgave maj 1993 (Elektricitetsrådet)", "offentlig": true, "maaCiteres": true },
+    { "id": "DS60364", "kort": "DS/HD 60364", "titel": "DS-håndbog 183:2026, Standardsamling til installationsbekendtgørelsen – DS/HD 60364-serien, 11. udgave", "offentlig": false, "maaCiteres": false },
+    { "id": "HIST", "kort": "SBEK historie", "titel": "Stærkstrømsbekendtgørelsens historie gennem de seneste mere end 100 år (Sikkerhedsstyrelsen)", "offentlig": true, "maaCiteres": true },
+    { "id": "TIDSL", "kort": "SBEK tidslinje", "titel": "Stærkstrømsbekendtgørelsens historie – tidslinje (Sikkerhedsstyrelsen)", "offentlig": true, "maaCiteres": true }
+  ]
+}

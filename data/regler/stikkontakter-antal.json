@@ -1,0 +1,254 @@
+{
+  "emne": "stikkontakter-antal",
+  "navn": "Antal stikkontakter og tilslutningssteder",
+  "regler": [
+    {
+      "id": "stik-beboelse@1951", "tjekpunkt": "stik-beboelse", "punkt": "11",
+      "spoergsmaal": "Er der det krævede antal stikkontakter?",
+      "rumTyper": ["beboelsesrum"], "gyldigFra": "1951-01-01", "gyldigTil": "1958-11-11",
+      "betingelser": { "ikkeBoligtyper": ["fritidshus"] },
+      "tilbagevirkende": false,
+      "krav": "Rum under 10 m²: mindst 1 stikkontakt. Over 10 m²: mindst 2.",
+      "tjek": "Tæl stikkontakter (dobbelt = 2; klasse II-udtag tæller ikke).",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.2 punkt (11)", "side": 36 }],
+      "noter": "Antalskravene gælder ikke sommerhuse."
+    },
+    {
+      "id": "stik-beboelse@1958", "tjekpunkt": "stik-beboelse", "punkt": "11",
+      "spoergsmaal": "Er der det krævede antal stikkontakter?",
+      "rumTyper": ["beboelsesrum"], "gyldigFra": "1958-11-12", "gyldigTil": "1964-12-31",
+      "betingelser": { "ikkeBoligtyper": ["fritidshus"] },
+      "tilbagevirkende": false,
+      "krav": "Under 10 m²: 1; over 10 m²: 2; største beboelsesrum: 3; entré: 1.",
+      "tjek": "Tæl stikkontakter (dobbelt = 2; klasse II-udtag tæller ikke).",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.2 punkt (11)", "side": 36 }],
+      "noter": "Antalskravene gælder ikke sommerhuse."
+    },
+    {
+      "id": "stik-beboelse@1965", "tjekpunkt": "stik-beboelse", "punkt": "11",
+      "spoergsmaal": "Er der det krævede antal stikkontakter?",
+      "rumTyper": ["beboelsesrum"], "gyldigFra": "1965-01-01", "gyldigTil": "1975-03-31",
+      "betingelser": { "ikkeBoligtyper": ["fritidshus"] },
+      "tilbagevirkende": false,
+      "krav": "Efter gulvareal: ≤ 10 m²: 2 · 10–14 m²: 3 · 14–18 m²: 4 · 18–22 m²: 5 · 22–26 m²: 6 · over 26 m²: 7. Entré mindst 1.",
+      "tjek": "Mål rummet og tæl (dobbelt = 2; klasse II-udtag tæller ikke).",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.2 punkt (11)", "side": 36 }],
+      "noter": "Antalskravene gælder ikke sommerhuse."
+    },
+    {
+      "id": "stik-beboelse@1975", "tjekpunkt": "stik-beboelse", "punkt": "11",
+      "spoergsmaal": "Er der det krævede antal stikkontakter?",
+      "rumTyper": ["beboelsesrum"], "gyldigFra": "1975-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 stikkontakt pr. påbegyndt 4 m² gulvareal, dog højst 8 krævet pr. rum (også entré, gang, hobbyrum m.m.).",
+      "tjek": "Areal under faste skabe tæller ikke. Dobbelt = 2; klasse II-udtag tæller ikke.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (11)", "side": 36 },
+        { "dokument": "AFS6", "henvisning": "801.53", "side": 345 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "stik-beboelse@2019", "tjekpunkt": "stik-beboelse", "punkt": "11",
+      "spoergsmaal": "Er der det krævede antal stikkontakter?",
+      "rumTyper": ["beboelsesrum"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 stikkontakt pr. påbegyndt 4 m², højst 10 krævet pr. rum. Placeret hvor de skal bruges.",
+      "tjek": "Areal under faste skabe tæller ikke. Dobbelt = 2; klasse II-udtag tæller ikke.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (11)", "side": 36 },
+        { "dokument": "BEK1082", "henvisning": "§ 57, stk. 1", "side": 6 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tilslutningssteder-sekundaert@altid", "tjekpunkt": "tilslutningssteder-sekundaert", "punkt": "16",
+      "spoergsmaal": "Er der det fornødne antal tilslutningssteder?",
+      "rumTyper": ["sekundaert"], "gyldigFra": null, "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Intet fast antal i sekundære rum, men stikkontakter og lampeudtag i det omfang rummets brug kræver.",
+      "tjek": "Vurdér om rummet kan bruges som tiltænkt uden forlængerledninger.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.3 punkt (16)", "side": 39 }],
+      "noter": ""
+    },
+    {
+      "id": "tilslutningssteder-sekundaert@2019", "tjekpunkt": "tilslutningssteder-sekundaert", "punkt": "16",
+      "spoergsmaal": "Er der det fornødne antal tilslutningssteder?",
+      "rumTyper": ["sekundaert"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Intet fast antal, men i nødvendigt omfang. WC-rum: mindst 1 stikkontakt.",
+      "tjek": "WC: find stikkontakten.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.3 punkt (16)", "side": 39 },
+        { "dokument": "BEK1082", "henvisning": "§ 57, stk. 4-5", "side": 6 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "stik-koekken@1951", "tjekpunkt": "stik-koekken", "punkt": "21",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i køkkenet?",
+      "rumTyper": ["koekken"], "gyldigFra": "1951-01-01", "gyldigTil": "1963-04-30",
+      "betingelser": { "ikkeBoligtyper": ["fritidshus"] },
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 stikkontakt i køkkenet.",
+      "tjek": "Tæl stikkontakter.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.4 punkt (21)", "side": 41 }],
+      "noter": "Gælder ikke sommerhuse."
+    },
+    {
+      "id": "stik-koekken@1963", "tjekpunkt": "stik-koekken", "punkt": "21",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i køkkenet?",
+      "rumTyper": ["koekken"], "gyldigFra": "1963-05-01", "gyldigTil": "1971-12-31",
+      "betingelser": { "ikkeBoligtyper": ["fritidshus"] },
+      "tilbagevirkende": false,
+      "krav": "Mindst 2 stikkontakter i køkkenet.",
+      "tjek": "Tæl stikkontakter.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.4 punkt (21)", "side": 41 }],
+      "noter": "Gælder ikke sommerhuse."
+    },
+    {
+      "id": "stik-koekken@1972", "tjekpunkt": "stik-koekken", "punkt": "21",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i køkkenet?",
+      "rumTyper": ["koekken"], "gyldigFra": "1972-01-01", "gyldigTil": "1975-03-31",
+      "betingelser": { "ikkeBoligtyper": ["fritidshus"] },
+      "tilbagevirkende": false,
+      "krav": "Mindst 3 stikkontakter i køkkenet.",
+      "tjek": "Tæl stikkontakter.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.4 punkt (21)", "side": 41 }],
+      "noter": "Gælder ikke sommerhuse."
+    },
+    {
+      "id": "stik-koekken@1975", "tjekpunkt": "stik-koekken", "punkt": "21",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i køkkenet?",
+      "rumTyper": ["koekken"], "gyldigFra": "1975-04-01", "gyldigTil": "1983-03-31",
+      "tilbagevirkende": false,
+      "krav": "Mindst 3 stikkontakter, alle med jord.",
+      "tjek": "Tæl stikkontakter og se at de har jordkontakt.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.4 punkt (21)", "side": 41 }],
+      "noter": ""
+    },
+    {
+      "id": "stik-koekken@1983", "tjekpunkt": "stik-koekken", "punkt": "21",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i køkkenet?",
+      "rumTyper": ["koekken"], "gyldigFra": "1983-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Mindst 3 disponible stikkontakter med jord. Er køkkenet del af et større rum, skal resten af rummet have 1 pr. påbegyndt 4 m² (højst 8 krævet).",
+      "tjek": "Tæl frie stikkontakter (ikke til faste apparater eller over 2 m). Uden naturlig afgrænsning regnes køkkenregionen som 7 m².",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.4 punkt (21)", "side": 41 },
+        { "dokument": "AFS6", "henvisning": "801.53 og bilag A til kapitel 801", "side": 345 }
+      ],
+      "noter": "7 m²-reglen og 'over 2 m tæller ikke' er fra afsnit 6 (2001)."
+    },
+    {
+      "id": "stik-koekken@2019", "tjekpunkt": "stik-koekken", "punkt": "21",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i køkkenet?",
+      "rumTyper": ["koekken"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Mindst 3 stikkontakter i køkkenregionen, placeret hvor små køkkenapparater bruges. Kogeniche mindst 1. Køkken-alrum: hele rummet 1 pr. påbegyndt 4 m² (højst 10).",
+      "tjek": "Se placering ved køkkenbordet; de 3 kan tælles med i rummets samlede antal.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.4 punkt (21)", "side": 41 },
+        { "dokument": "BEK1082", "henvisning": "§ 57, stk. 1-3", "side": 6 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "grupper-koekken@2003", "tjekpunkt": "grupper-koekken", "punkt": "22",
+      "spoergsmaal": "Køkkenets 3 stikkontakter på to grupper?",
+      "rumTyper": ["koekken"], "gyldigFra": "2003-01-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "De 3 stikkontakter til små apparater fordelt på mindst 2 lysgrupper. En flerfaset gruppe tæller som én.",
+      "tjek": "Slå grupper fra én ad gangen og se hvilke stikkontakter der går ud.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.4 punkt (22)", "side": 42 },
+        { "dokument": "AFS6", "henvisning": "801.53", "side": 345 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "grupper-koekken@2019", "tjekpunkt": "grupper-koekken", "punkt": "22",
+      "spoergsmaal": "Køkkenets 3 stikkontakter på to grupper?",
+      "rumTyper": ["koekken"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "De 3 stikkontakter på mindst 2 lysgrupper. Højforbrug (komfur, ovn, opvaskemaskine m.m.) på egne grupper, som ikke tæller med i de 2.",
+      "tjek": "Slå grupper fra én ad gangen. Elkedel/kaffemaskine/mikroovn er ikke højforbrug.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.4 punkt (22)", "side": 42 },
+        { "dokument": "BEK1082", "henvisning": "§ 57, stk. 2", "side": 6 }
+      ],
+      "noter": "Ved udvidelse af eksisterende køkken: op til 2 nye stikkontakter må tilføjes uden fordeling på 2 grupper (BEK 1082 § 66)."
+    },
+    {
+      "id": "stik-bad@1994", "tjekpunkt": "stik-bad", "punkt": "28",
+      "spoergsmaal": "Er der den krævede stikkontakt i badeværelset?",
+      "rumTyper": ["bad"], "gyldigFra": "1994-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 stikkontakt (ud over evt. shaverstik), når der er plads til den i område 3 eller uden for zonerne.",
+      "tjek": "Find stikkontakten og vurdér om badet er for lille til en lovlig placering.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.5 punkt (28)", "side": 44 },
+        { "dokument": "AFS6", "henvisning": "801.53", "side": 345 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "stik-bad@2019", "tjekpunkt": "stik-bad", "punkt": "28",
+      "spoergsmaal": "Er der den krævede stikkontakt i badeværelset?",
+      "rumTyper": ["bad"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 stikkontakt uden for zonerne (område 0, 1, 2), medmindre badet er for lille.",
+      "tjek": "Find stikkontakten og kontrollér den sidder uden for område 2.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.5 punkt (28)", "side": 44 },
+        { "dokument": "BEK1082", "henvisning": "§ 57, stk. 4", "side": 6 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "stik-bryggers@1975", "tjekpunkt": "stik-bryggers", "punkt": "35",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i bryggerset?",
+      "rumTyper": ["bryggers"], "gyldigFra": "1975-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 stikkontakt pr. påbegyndt 4 m², højst 8 krævet. (Før 1.4.1975: intet fast antal, men i nødvendigt omfang.)",
+      "tjek": "Areal under faste skabe tæller ikke. Dobbelt = 2.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.6 punkt (35)", "side": 50 },
+        { "dokument": "AFS6", "henvisning": "801.53", "side": 345 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "stik-bryggers@2019", "tjekpunkt": "stik-bryggers", "punkt": "35",
+      "spoergsmaal": "Er der det krævede antal stikkontakter i bryggerset?",
+      "rumTyper": ["bryggers"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Mindst 1 pr. påbegyndt 4 m², højst 10 krævet; placeret hvor de skal bruges.",
+      "tjek": "Areal under faste skabe tæller ikke. Dobbelt = 2.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.6 punkt (35)", "side": 50 },
+        { "dokument": "BEK1082", "henvisning": "§ 57, stk. 1", "side": 6 }
+      ],
+      "noter": ""
+    }
+  ]
+}

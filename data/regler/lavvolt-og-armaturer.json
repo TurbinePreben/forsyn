@@ -1,0 +1,183 @@
+{
+  "emne": "lavvolt-og-armaturer",
+  "navn": "Lavvolt og indbygningsarmaturer",
+  "regler": [
+    {
+      "id": "lavvolt-selv@altid", "tjekpunkt": "lavvolt-selv", "punkt": "8.5.7",
+      "spoergsmaal": "Er lavvoltinstallationen udført som SELV?",
+      "rumTyper": ["lavvolt"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Lavvolt (ekstra lav spænding) kun som SELV, højst 50 V a.c./120 V d.c. Færdige CE-mærkede lampesæt er brugsgenstande og monteres efter fabrikantens anvisning.",
+      "tjek": "Se mærkning på transformer/driver.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 indledning", "side": 53 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-forsyning-fast@altid", "tjekpunkt": "lavvolt-forsyning-fast", "punkt": "42",
+      "spoergsmaal": "Er strømforsyninger fastgjort?",
+      "rumTyper": ["lavvolt"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Transformer/konverter installeret efter fabrikantens anvisning. I safeboks regnes den for fastgjort, hvis boksen har hylde/anordning til den.",
+      "tjek": "Tag et armatur ned og se om forsyningen ligger løst.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (42)", "side": 53 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-sikring@1963", "tjekpunkt": "lavvolt-sikring", "punkt": "43",
+      "spoergsmaal": "Er der anvendt sikringer svarende til installationen?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "1963-05-01", "gyldigTil": "1975-03-31",
+      "tilbagevirkende": false,
+      "krav": "Transformer kortslutningssikker, eller sikringer på primær- eller sekundærside. Over 50 VA: sikring/automat ved kredsens udgangspunkt.",
+      "tjek": "Se transformerens mærkning og sikring.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (43)", "side": 53 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-sikring@1975", "tjekpunkt": "lavvolt-sikring", "punkt": "43",
+      "spoergsmaal": "Er der anvendt sikringer svarende til installationen?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "1975-04-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Ledningerne overstrømsbeskyttet: efter de generelle regler, via primærsiden (effektiv mod både kortslutning og overbelastning), eller ved at sekundærstrømmen er begrænset under ledningernes strømværdi.",
+      "tjek": "Se sikring og trafo-data ift. ledningstværsnit.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (43)", "side": 53 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-sikring@1994", "tjekpunkt": "lavvolt-sikring", "punkt": "43",
+      "spoergsmaal": "Er der anvendt sikringer svarende til installationen?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "1994-04-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Ledninger beskyttet mod kortslutning og overbelastning efter de almindelige regler; kortslutningsstrømmen i kredsens endepunkt skal kunne udløse beskyttelsen. Beskyttelse på primærsiden er OK, hvis lavvoltkredsen reelt er beskyttet.",
+      "tjek": "Vurdér sikring, trafo og ledningslængde/tværsnit.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (43)", "side": 54 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-ledning@altid", "tjekpunkt": "lavvolt-ledning", "punkt": "44",
+      "spoergsmaal": "Er der anvendt korrekt ledningsmateriel og tværsnit?",
+      "rumTyper": ["lavvolt"], "gyldigFra": null, "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Ingen særlige krav til ledningsmateriale. Over 24 V: isoleret eller berøringsbeskyttet. Højst 24 V: må være uisoleret – dog ikke i badeværelser.",
+      "tjek": "Se uisolerede ledere og spænding.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (44)", "side": 54 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-ledning@1994", "tjekpunkt": "lavvolt-ledning", "punkt": "44",
+      "spoergsmaal": "Er der anvendt korrekt ledningsmateriel og tværsnit?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "1994-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Isolerede ledere ≥ 250 V – eller IP2X/isolation prøvet med 500 V (fx lavvoltledning). Uisoleret kun ≤ 25 V a.c. og ikke i badeområder. Uisolerede/nedhængte ledere ≥ 4 mm². Spændingsfald højst 4 %. Tilledning til trafo ≥ 0,75 mm², sluttet i samme rum med aflastning.",
+      "tjek": "Se ledningstype, tværsnit og aflastning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (44)", "side": 54 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-ledning@2019", "tjekpunkt": "lavvolt-ledning", "punkt": "44",
+      "spoergsmaal": "Er der anvendt korrekt ledningsmateriel og tværsnit?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Som fra 1994, men spændingsfald fra trafo til fjerneste armatur højst 5 %. SELV-kredse installeres efter fabrikantens anvisninger.",
+      "tjek": "Se ledningstype, tværsnit og aflastning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (44)", "side": 54 }],
+      "noter": ""
+    },
+    {
+      "id": "armaturer-brand@altid", "tjekpunkt": "armaturer-brand", "punkt": "45",
+      "spoergsmaal": "Er belysningsarmaturer anvendt og placeret korrekt efter fabrikantens anvisninger?",
+      "rumTyper": ["lavvolt", "indbygning"], "gyldigFra": null, "gyldigTil": "1996-06-30",
+      "tilbagevirkende": false,
+      "krav": "Armaturer anbragt så de ikke giver skadelig opvarmning; nok køling og afstand til brændbart; fabrikantens anvisninger fulgt.",
+      "tjek": "Se afstand til isolering og træ omkring spots.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.7 punkt (45)", "side": 55 },
+        { "dokument": "HB", "henvisning": "8.5.13 punkt (72)", "side": 66 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "armaturer-brand@1996", "tjekpunkt": "armaturer-brand", "punkt": "45",
+      "spoergsmaal": "Er belysningsarmaturer anvendt og placeret korrekt efter fabrikantens anvisninger?",
+      "rumTyper": ["lavvolt", "indbygning"], "gyldigFra": "1996-07-01", "gyldigTil": "2002-02-28",
+      "tilbagevirkende": false,
+      "krav": "Som før. Armaturer på brændbart underlag skal være F-mærkede.",
+      "tjek": "Se efter F-mærke på armaturer i træ/gips med brændbar bagside.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.7 punkt (45)", "side": 55 },
+        { "dokument": "HB", "henvisning": "8.5.13 punkt (72)", "side": 66 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "armaturer-brand@2002", "tjekpunkt": "armaturer-brand", "punkt": "45",
+      "spoergsmaal": "Er belysningsarmaturer anvendt og placeret korrekt efter fabrikantens anvisninger?",
+      "rumTyper": ["lavvolt", "indbygning"], "gyldigFra": "2002-03-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "F-mærke på brændbart underlag; armaturer der indbygges uden afstand til isolering/bygningsdel skal have 'F-hat'-mærket. Armaturer markedsført efter 1.4.2012: ny mærkning efter EN 60598-1:2007.",
+      "tjek": "Se mærkning. Mangler mærkeskiltet, kan UN være korrekt (HB 6.5).",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.7 punkt (45)", "side": 55 },
+        { "dokument": "HB", "henvisning": "8.5.13 punkt (72)", "side": 66 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-samlinger@1994", "tjekpunkt": "lavvolt-samlinger", "punkt": "46",
+      "spoergsmaal": "Er ledningssamlinger foretaget korrekt?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "1994-04-01", "gyldigTil": "2002-12-31",
+      "tilbagevirkende": false,
+      "krav": "Almindelige regler for samlinger. Fritsiddende samlemuffer accepteres, hvis trækaflastet (fx strips eller besnøring). (Før 1.4.1994: ingen særlige krav.)",
+      "tjek": "Se samlinger over loft.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (46)", "side": 56 }],
+      "noter": ""
+    },
+    {
+      "id": "lavvolt-samlinger@2003", "tjekpunkt": "lavvolt-samlinger", "punkt": "46",
+      "spoergsmaal": "Er ledningssamlinger foretaget korrekt?",
+      "rumTyper": ["lavvolt"], "gyldigFra": "2003-01-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Samlinger skal ligge i en egnet kapsling eller i armaturets lukkede tilslutningsrum. En safeboks med samlinger/grundisolerede ledere skal opfylde dåsekrav eller høre til armaturet.",
+      "tjek": "Se samlinger over loft og i safebokse.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.7 punkt (46)", "side": 56 }],
+      "noter": ""
+    },
+    {
+      "id": "brandtilloeb@altid", "tjekpunkt": "brandtilloeb", "punkt": "47",
+      "spoergsmaal": "Er loftet ved lamperne fri for brandtilløb?",
+      "rumTyper": ["lavvolt", "indbygning"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Ingen tegn på overlast eller beskadigelse ved armaturer, transformere og loft – fx misfarvning fra varme.",
+      "tjek": "Se efter brune/sorte mærker og sprøde ledninger.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.7 punkt (47)", "side": 56 },
+        { "dokument": "HB", "henvisning": "8.5.13 punkt (74)", "side": 67 }
+      ],
+      "noter": "Håndbogen angiver ingen standardkategori. Punktet handler om brandtilløb – overvej Risiko for brand."
+    },
+    {
+      "id": "indbygning-samlinger@altid", "tjekpunkt": "indbygning-samlinger", "punkt": "73",
+      "spoergsmaal": "Er ledningssamlinger foretaget korrekt?",
+      "rumTyper": ["indbygning"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Fast installation afsluttet i en tilgængelig dåse (fx tilgængelig ved at tage ét armatur ned) eller direkte i egnede armaturer.",
+      "tjek": "Tag et armatur ned og find samlingen.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.13 punkt (73)", "side": 67 }],
+      "noter": ""
+    }
+  ]
+}

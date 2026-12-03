@@ -1,0 +1,106 @@
+{
+  "emne": "fejlstroem",
+  "navn": "Fejlstrømsafbryder (RCD)",
+  "regler": [
+    {
+      "id": "rcd-type@altid", "tjekpunkt": "rcd-type", "punkt": "5",
+      "spoergsmaal": "RCD 30 mA af rigtig type?",
+      "rumTyper": ["tavle"], "gyldigFra": null, "gyldigTil": "1991-06-30",
+      "tilbagevirkende": false,
+      "krav": "Findes der RCD, accepteres 30 mA type AC (HFI).",
+      "tjek": "Se type og mærkeudløsestrøm på RCD'en.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.1 punkt (5)", "side": 34 }],
+      "noter": "Om en RCD overhovedet skal findes, afgøres af kravet om RCD i alle boliger fra 1.7.2008 (tjekpunkt 'RCD i alle boliger')."
+    },
+    {
+      "id": "rcd-type@1991", "tjekpunkt": "rcd-type", "punkt": "5",
+      "spoergsmaal": "RCD 30 mA af rigtig type?",
+      "rumTyper": ["tavle"], "gyldigFra": "1991-07-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Nye boliger: RCD 30 mA type A (HPFI). Afsnit 6: i boliger kun PFI/HPFI – ikke typen der kun udløser for vekselstrøm.",
+      "tjek": "Se typemærkning (type A-symbol) og 30 mA.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.1 punkt (5)", "side": 34 },
+        { "dokument": "AFS6", "henvisning": "801.531.2", "side": 345 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "rcd-type@2019", "tjekpunkt": "rcd-type", "punkt": "5",
+      "spoergsmaal": "RCD 30 mA af rigtig type?",
+      "rumTyper": ["tavle"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Normalt mindst 2 RCD'er (type A, 30 mA), så én fejl ikke slår hele installationen ud. Type AC er ikke tilladt i boliger.",
+      "tjek": "Tæl RCD'er og se type.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.1 punkt (5)", "side": 34 },
+        { "dokument": "BEK1082", "henvisning": "§ 53", "side": 6 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "rcd-alle-boliger@2008", "tjekpunkt": "rcd-alle-boliger", "punkt": "65",
+      "spoergsmaal": "Har boligen en virksom RCD 30 mA?",
+      "rumTyper": ["tavle"], "gyldigFra": "2008-07-01", "gyldigTil": "2017-06-30",
+      "tilbagevirkende": true,
+      "krav": "Uanset installationens alder skal boligen have en fungerende 30 mA-RCD (HFI eller HPFI).",
+      "tjek": "Find RCD'en og tryk på testknappen.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.12 punkt (65)", "side": 61 },
+        { "dokument": "BEK1082", "henvisning": "§ 87, stk. 4, nr. 5 (afsnit 8 af 13.11.2006)", "side": 9 }
+      ],
+      "noter": "Afsnit 8 (krav om HFI/HPFI i eksisterende installationer) er ikke hentet; datoen 1.7.2008 er fra Håndbogen."
+    },
+    {
+      "id": "rcd-alle-boliger@2017", "tjekpunkt": "rcd-alle-boliger", "punkt": "65",
+      "spoergsmaal": "Har boligen en virksom RCD 30 mA?",
+      "rumTyper": ["tavle"], "gyldigFra": "2017-07-01", "gyldigTil": null,
+      "tilbagevirkende": true,
+      "krav": "Også i eksisterende installationer: stikkontakter op til 16 A og andre tilslutningssteder op til 20 A skal være beskyttet af RCD højst 30 mA (enkelte undtagelser, fx særligt mærkede stikkontakter til enkelte apparater).",
+      "tjek": "Kontrollér at alle stikkontaktgrupper går over RCD 30 mA.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "BEK1082", "henvisning": "§ 61", "side": 6 },
+        { "dokument": "HB", "henvisning": "8.5.12 punkt (65)", "side": 61 }
+      ],
+      "noter": "BEK 1082 kap. 5 handler om eksisterende installationer og gælder derfor uanset installationens alder."
+    },
+    {
+      "id": "rcd-maaling@altid", "tjekpunkt": "rcd-maaling", "punkt": "6",
+      "spoergsmaal": "Fungerer RCD'er korrekt ved kontrolmåling?",
+      "rumTyper": ["tavle"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "RCD skal udløse senest efter 300 ms ved en prøvestrøm lig mærkeudløsestrømmen (EN 61008-1).",
+      "tjek": "Mål udløsetid ved IΔn (fx 30 mA). Indtast gerne under Målinger.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.1 punkt (6)", "side": 34 }],
+      "noter": ""
+    },
+    {
+      "id": "rcd-testknap@altid", "tjekpunkt": "rcd-testknap", "punkt": "7",
+      "spoergsmaal": "Slår RCD'er fra ved tryk på testknappen?",
+      "rumTyper": ["tavle"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Prøvekredsen skal virke og frakoble installationen ved tryk på testknappen.",
+      "tjek": "Tryk på testknappen på hver RCD.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.1 punkt (7)", "side": 34 }],
+      "noter": ""
+    },
+    {
+      "id": "fejlbeskyttet@altid", "tjekpunkt": "fejlbeskyttet", "punkt": "8",
+      "spoergsmaal": "Er hele installationen fejlbeskyttet?",
+      "rumTyper": ["tavle"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Stikkontakter og tilslutningssteder som hovedregel beskyttet af RCD 30 mA (også ved klasse II-materiel). Dele kan være beskyttet på anden måde, fx separat kreds eller dobbeltisolation.",
+      "tjek": "Følg grupperne: går de over RCD? Noter undtagelser (fx fjernvarmemåler).",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.1 punkt (8)", "side": 34 }],
+      "noter": "Håndbogen angiver ikke et årstal for punkt (8)."
+    }
+  ]
+}

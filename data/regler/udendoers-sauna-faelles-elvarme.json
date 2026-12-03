@@ -1,0 +1,171 @@
+{
+  "emne": "udendoers-sauna-faelles-elvarme",
+  "navn": "Udendørs, sauna, fællesinstallation og elvarme",
+  "regler": [
+    {
+      "id": "kapsling-udenpaa@1939", "tjekpunkt": "kapsling-udenpaa", "punkt": "51",
+      "spoergsmaal": "Har det elektriske materiel den korrekte kapslingsklasse?",
+      "rumTyper": ["udenpaa"], "gyldigFra": "1939-04-01", "gyldigTil": "1963-04-30",
+      "tilbagevirkende": false,
+      "krav": "Materiel i det fri og uden på bygninger i vandtæt udførelse eller i tætte kasser af galvaniseret jern.",
+      "tjek": "Se stikkontakter, lamper og apparater udvendigt.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.8 punkt (51)", "side": 57 }],
+      "noter": ""
+    },
+    {
+      "id": "kapsling-udenpaa@1963", "tjekpunkt": "kapsling-udenpaa", "punkt": "51",
+      "spoergsmaal": "Har det elektriske materiel den korrekte kapslingsklasse?",
+      "rumTyper": ["udenpaa"], "gyldigFra": "1963-05-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Regntæt (IP23). Lavere end 0,5 m fra terræn/tag: stænktæt (IP44).",
+      "tjek": "Se IP-mærkning og monteringshøjde.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.8 punkt (51)", "side": 57 }],
+      "noter": ""
+    },
+    {
+      "id": "kapsling-udenpaa@1994", "tjekpunkt": "kapsling-udenpaa", "punkt": "51",
+      "spoergsmaal": "Har det elektriske materiel den korrekte kapslingsklasse?",
+      "rumTyper": ["udenpaa"], "gyldigFra": "1994-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Generelt IPX3. Under 0,5 m over jord/tag: IPX4. Under udhæng/carporttag: IPX1. Vurdér om materiellet passer til stedet.",
+      "tjek": "Se IP-mærkning og hvilket vand materiellet rammes af.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.8 punkt (51)", "side": 57 }],
+      "noter": ""
+    },
+    {
+      "id": "kapsling-udenpaa@2019", "tjekpunkt": "kapsling-udenpaa", "punkt": "51",
+      "spoergsmaal": "Har det elektriske materiel den korrekte kapslingsklasse?",
+      "rumTyper": ["udenpaa"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Materiellet skal være egnet til stedet og tåle de ydre påvirkninger (temperatur, vand, fugt, støv, korrosion, slag, vibration, planter/dyr, sol/UV, vind).",
+      "tjek": "Vurdér placering og mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.8 punkt (51)", "side": 58 }],
+      "noter": ""
+    },
+    {
+      "id": "sauna-placering@altid", "tjekpunkt": "sauna-placering", "punkt": "53",
+      "spoergsmaal": "Er installationen og brugsgenstande korrekt placeret i saunaen?",
+      "rumTyper": ["sauna"], "gyldigFra": null, "gyldigTil": "1963-04-30",
+      "tilbagevirkende": false,
+      "krav": "Intet koblingsudstyr (heller ikke stikkontakter) i saunaen – undtagen termostater og temperaturbegrænsere.",
+      "tjek": "Se efter afbrydere og stikkontakter i saunarummet.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.9 punkt (53)", "side": 58 }],
+      "noter": "Håndbogen angiver ikke årstal for forbuddet mod koblingsudstyr."
+    },
+    {
+      "id": "sauna-placering@1963", "tjekpunkt": "sauna-placering", "punkt": "53",
+      "spoergsmaal": "Er installationen og brugsgenstande korrekt placeret i saunaen?",
+      "rumTyper": ["sauna"], "gyldigFra": "1963-05-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Intet koblingsudstyr undtagen termostat/temperaturbegrænser. Brugsgenstande IP34 (IP44); belysning IP22.",
+      "tjek": "Se IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.9 punkt (53)", "side": 58 }],
+      "noter": ""
+    },
+    {
+      "id": "sauna-placering@1994", "tjekpunkt": "sauna-placering", "punkt": "53",
+      "spoergsmaal": "Er installationen og brugsgenstande korrekt placeret i saunaen?",
+      "rumTyper": ["sauna"], "gyldigFra": "1994-04-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Intet koblingsudstyr undtagen termostat/temperaturbegrænser. Alt materiel mindst IP24; IPX5 hvis der må forventes spuling.",
+      "tjek": "Se IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.9 punkt (53)", "side": 58 }],
+      "noter": ""
+    },
+    {
+      "id": "faelles-lysgrupper@1981", "tjekpunkt": "faelles-lysgrupper", "punkt": "56",
+      "spoergsmaal": "Fælles adgangsvej: lys på mindst to grupper?",
+      "rumTyper": ["faelles"], "gyldigFra": "1981-07-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Lys i fælles adgangs- og flugtveje fordelt på mindst 2 lysgrupper, der kun forsyner lyset. (Før 1.7.1981: 1 gruppe OK.)",
+      "tjek": "Slå én gruppe fra og se at der stadig er lys.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.10 punkt (56)", "side": 59 }],
+      "noter": ""
+    },
+    {
+      "id": "faelles-lysgrupper@2019", "tjekpunkt": "faelles-lysgrupper", "punkt": "56",
+      "spoergsmaal": "Fælles adgangsvej: lys på mindst to grupper?",
+      "rumTyper": ["faelles"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Som udgangspunkt 2 lysgrupper. Adgangsveje for få personer med lette evakueringsforhold må have 1 gruppe.",
+      "tjek": "Vurdér opgangens størrelse og evakuering.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.10 punkt (56)", "side": 59 }],
+      "noter": ""
+    },
+    {
+      "id": "faelles-rcd@1981", "tjekpunkt": "faelles-rcd", "punkt": "57",
+      "spoergsmaal": "Fælles adgangsvej: lysgrupper på hver sin RCD?",
+      "rumTyper": ["faelles"], "gyldigFra": "1981-07-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Krævede lysgrupper må ikke gå over samme RCD. Ældre anlæg med fælles nul kræver ikke RCD; klasse II-anlæg kræver ikke RCD.",
+      "tjek": "Følg grupperne tilbage til RCD'erne.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.10 punkt (57)", "side": 59 }],
+      "noter": ""
+    },
+    {
+      "id": "faelles-rcd@2019", "tjekpunkt": "faelles-rcd", "punkt": "57",
+      "spoergsmaal": "Fælles adgangsvej: lysgrupper på hver sin RCD?",
+      "rumTyper": ["faelles"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Krævede lysgrupper ikke over samme RCD; hver RCD må højst beskytte én gruppe.",
+      "tjek": "Følg grupperne tilbage til RCD'erne.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.10 punkt (57)", "side": 60 }],
+      "noter": ""
+    },
+    {
+      "id": "faelles-taending@1981", "tjekpunkt": "faelles-taending", "punkt": "58",
+      "spoergsmaal": "Fælles adgangsvej: tænder alt lyset samtidig?",
+      "rumTyper": ["faelles"], "gyldigFra": "1981-07-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Med trykkontakter skal alle lamper i opgangen tænde. Lyset må ikke kunne slukkes med tryk (ingen kip-relæ). Stedsebrændende/skumringsrelæ: tryk kan undværes; urstyret: tryk kræves.",
+      "tjek": "Tryk og se hele opgangen.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.10 punkt (58)", "side": 60 }],
+      "noter": ""
+    },
+    {
+      "id": "faelles-taending@2019", "tjekpunkt": "faelles-taending", "punkt": "58",
+      "spoergsmaal": "Fælles adgangsvej: tænder alt lyset samtidig?",
+      "rumTyper": ["faelles"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Belysningsniveau fastlagt ud fra risikovurdering (lavrisiko: 1 gruppe; ellers så én fejl ikke efterlader området mørkt). Dæmpbart lys skal kunne sættes på fuld styrke med en afbryder.",
+      "tjek": "Spørg til risikovurdering; afprøv afbrydere.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.10 punkt (58)", "side": 60 }],
+      "noter": ""
+    },
+    {
+      "id": "elvarme-intakt@altid", "tjekpunkt": "elvarme-intakt", "punkt": "60",
+      "spoergsmaal": "Er brugsgenstandene intakte og ubeskadigede?",
+      "rumTyper": ["elvarme"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Elvarme ubeskadiget; ubenyttede åbninger lukket med blændplader/-propper.",
+      "tjek": "Se radiatorer, termostater og tilslutningsdåser.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.11 punkt (60)", "side": 60 }],
+      "noter": ""
+    },
+    {
+      "id": "elvarme-funktion@altid", "tjekpunkt": "elvarme-funktion", "punkt": "63",
+      "spoergsmaal": "Fungerer elvarmen?",
+      "rumTyper": ["elvarme"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Sammenhold ejerens oplysninger om funktion med det du ser.",
+      "tjek": "Mærk/mål om radiatorerne varmer.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.11 punkt (63)", "side": 61 }],
+      "noter": ""
+    }
+  ]
+}

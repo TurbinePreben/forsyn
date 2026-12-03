@@ -1,0 +1,124 @@
+{
+  "_beskrivelse": "Regelsæt og perioder. gyldigFra/gyldigTil = perioden hvor regelsættet lovligt måtte bruges (inkl. overgang). kravFra/kravTil = perioden hvor Håndbogens daterede krav svarer til dette regelsæt (de obligatoriske datoer). forlaengelse = ekstra periode, kun hvis delen var færdigprojekteret/påbegyndt før en skæringsdato. praecision 'aar' betyder at kun årstallet er kendt fra kilden.",
+  "regelsaet": [
+    {
+      "id": "forskrifter-1908",
+      "navn": "Forskrifter for udførelse og drift af elektriske stærkstrømsanlæg",
+      "gyldigFra": "1908-01-01",
+      "gyldigTil": "1911-12-31",
+      "praecision": "aar",
+      "overgang": [],
+      "kilde": { "dokument": "HIST", "henvisning": "1908", "side": 3 },
+      "noter": "Kun årstal kendt. Slutdato sat til dagen før næste udgave."
+    },
+    {
+      "id": "forskrifter-1912",
+      "navn": "Forskrifter for udførelse og drift af elektriske stærkstrømsanlæg, 2. udgave",
+      "gyldigFra": "1912-01-01",
+      "gyldigTil": "1924-01-25",
+      "praecision": "aar",
+      "overgang": [],
+      "kilde": { "dokument": "HIST", "henvisning": "1912", "side": 5 },
+      "noter": "Kun årstal kendt."
+    },
+    {
+      "id": "sr-1924",
+      "navn": "Stærkstrømsreglementet af 26. januar 1924",
+      "gyldigFra": "1924-01-26",
+      "gyldigTil": "1930-02-07",
+      "praecision": "aar",
+      "overgang": [],
+      "kilde": { "dokument": "HIST", "henvisning": "1924", "side": 8 },
+      "noter": "Datoen er reglementets titeldato; ikrafttræden er ikke fundet."
+    },
+    {
+      "id": "sr-1930",
+      "navn": "Stærkstrømsreglementet af 8. februar 1930",
+      "gyldigFra": "1930-02-08",
+      "gyldigTil": "1938-12-21",
+      "praecision": "aar",
+      "overgang": [],
+      "kilde": { "dokument": "HIST", "henvisning": "1930", "side": 10 },
+      "noter": "Datoen er reglementets titeldato; ikrafttræden er ikke fundet."
+    },
+    {
+      "id": "sr-1938",
+      "navn": "Stærkstrømsreglementet af 22. december 1938",
+      "gyldigFra": "1938-12-22",
+      "gyldigTil": "1946-09-30",
+      "praecision": "aar",
+      "overgang": [],
+      "kilde": { "dokument": "HIST", "henvisning": "1938", "side": 11 },
+      "noter": "Datoen er reglementets titeldato; ikrafttræden er ikke fundet."
+    },
+    {
+      "id": "sr-1946",
+      "navn": "Stærkstrømsreglementet af 1. oktober 1946 (2. udgave 1954)",
+      "gyldigFra": "1946-10-01",
+      "gyldigTil": "1961-12-31",
+      "praecision": "aar",
+      "overgang": [],
+      "kilde": { "dokument": "HIST", "henvisning": "1946 og 1954", "side": 13 },
+      "noter": "Datoen er reglementets titeldato. Overgangen til 1962-reglementet er ikke fundet i kilderne."
+    },
+    {
+      "id": "sr-1962-b",
+      "navn": "Stærkstrømsreglementet 1962, afdeling B – Installationer (2. udg. 1975, 3. udg. 1979)",
+      "gyldigFra": "1962-01-01",
+      "gyldigTil": "1994-03-31",
+      "kravTil": "1994-03-31",
+      "praecision": "aar",
+      "udgaver": [
+        { "navn": "2. udgave (lysegrønne)", "aar": 1975, "kilde": { "dokument": "HIST", "henvisning": "1975", "side": 16 } },
+        { "navn": "3. udgave", "aar": 1979, "kilde": { "dokument": "TIDSL", "henvisning": "1975/79", "side": 1 } }
+      ],
+      "overgang": [
+        { "fra": "1993-07-01", "til": "1994-03-31", "alternativ": "elinst-1993", "kilde": { "dokument": "EI1993", "henvisning": "Indledning", "side": 21 } }
+      ],
+      "kilde": { "dokument": "HIST", "henvisning": "1962", "side": 15 },
+      "noter": "Startdato kun kendt som årstal. Slutdato: afdeling B måtte bruges frem til 1. april 1994 (1993-reglerne, indledning)."
+    },
+    {
+      "id": "elinst-1993",
+      "navn": "Stærkstrømsbekendtgørelsen, Elektriske installationer 1993",
+      "gyldigFra": "1993-07-01",
+      "gyldigTil": "2002-12-31",
+      "kravFra": "1994-04-01",
+      "kravTil": "2002-12-31",
+      "forlaengelse": { "til": "2003-12-31", "betingelse": "projektFoer", "skaeringsdato": "2003-01-01", "kilde": { "dokument": "AFS6", "henvisning": "Indledning", "side": 3 } },
+      "praecision": "dag",
+      "overgang": [
+        { "fra": "2001-07-01", "til": "2002-12-31", "alternativ": "afsnit6-2001", "kilde": { "dokument": "AFS6", "henvisning": "Indledning", "side": 3 } }
+      ],
+      "kilde": { "dokument": "EI1993", "henvisning": "Indledning", "side": 21 },
+      "noter": "Gyldig fra 1. juli 1993; de hidtidige regler (afd. B) måtte bruges til 1. april 1994. Installationer færdigprojekteret før 1. januar 2003 måtte færdiggøres efter 1993-reglerne til 1. januar 2004."
+    },
+    {
+      "id": "afsnit6-2001",
+      "navn": "Stærkstrømsbekendtgørelsen afsnit 6 (med 6A, 6B, 6C, 6D og afsnit 8)",
+      "gyldigFra": "2001-07-01",
+      "gyldigTil": "2019-06-30",
+      "kravFra": "2003-01-01",
+      "kravTil": "2019-06-30",
+      "forlaengelse": { "til": "2020-06-30", "betingelse": "projektFoer", "skaeringsdato": "2019-07-01", "kilde": { "dokument": "BEK1082", "henvisning": "§ 88, stk. 2", "side": 9 } },
+      "praecision": "dag",
+      "overgang": [
+        { "fra": "2017-07-01", "til": "2019-06-30", "alternativ": "bek1082-2016", "kilde": { "dokument": "BEK1082", "henvisning": "§ 87, stk. 1; § 88, stk. 1", "side": 9 } }
+      ],
+      "kilde": { "dokument": "AFS6", "henvisning": "Indledning", "side": 3 },
+      "noter": "Ophævet 1. juli 2019 (BEK 1082 § 87, stk. 4). Elektriske installationer 1993 måtte bruges frem til 1. januar 2003."
+    },
+    {
+      "id": "bek1082-2016",
+      "navn": "BEK 1082/2016 (installationsbekendtgørelsen) + DS/HD 60364",
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "kravFra": "2019-07-01",
+      "kravTil": null,
+      "praecision": "dag",
+      "overgang": [],
+      "kilde": { "dokument": "BEK1082", "henvisning": "§ 87, stk. 1; § 88", "side": 9 },
+      "noter": "Håndbogens krav 'fra 1. juli 2019' forudsætter at installationen er udført efter installationsbekendtgørelsen (HB 8.4, s. 30). Udgaven af DS/HD 60364 bestemmes af udførelsestidspunktet (BEK 1082 § 3, stk. 4)."
+    }
+  ]
+}

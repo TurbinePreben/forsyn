@@ -1,0 +1,127 @@
+{
+  "emne": "svoemmebassin",
+  "navn": "Svømmebassin, indendørs",
+  "regler": [
+    {
+      "id": "bassin-fejlbeskyttelse@1963", "tjekpunkt": "bassin-fejlbeskyttelse", "punkt": "65",
+      "spoergsmaal": "Er installationen fejlbeskyttet?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1963-05-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Stikkontakter (hvor de lovligt må sidde) via RCD 30 mA (HFI/HPFI) eller sekundær kreds (shaverstik). Nye boliger fra 1.7.1991: type A.",
+      "tjek": "Følg stikkontakternes gruppe til RCD.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (65)", "side": 61 }],
+      "noter": "Før 1.5.1963 fandtes ingen særlige regler for indendørs bassiner i private boliger; vurdér efter reglerne for fugtige rum (HB 8.5.12, s. 61)."
+    },
+    {
+      "id": "bassin-fejlbeskyttelse@1994", "tjekpunkt": "bassin-fejlbeskyttelse", "punkt": "65",
+      "spoergsmaal": "Er installationen fejlbeskyttet?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1994-04-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Område 0 og 1: kun SELV ≤ 12 V a.c./30 V d.c. Område 2: SELV, RCD 30 mA type A eller separat strømkreds.",
+      "tjek": "Mål områderne og se beskyttelsen.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (65)", "side": 61 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-placering@1963", "tjekpunkt": "bassin-placering", "punkt": "66",
+      "spoergsmaal": "Bassin: installation placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1963-05-01", "gyldigTil": "1968-11-25",
+      "tilbagevirkende": false,
+      "krav": "Ingen måler/tavle/sikringer i rummet. Afbrydere isolerende og ≥ 1,7 m over gulv eller ≥ 1 m fra kar/bruser. Stikkontakter vandtætte/planforsænkede, jordet eller ≤ 65 V, ≥ 1,7 m over gulv.",
+      "tjek": "Mål højder og afstande.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (66)", "side": 61 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-placering@1968", "tjekpunkt": "bassin-placering", "punkt": "66",
+      "spoergsmaal": "Bassin: installation placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1968-11-26", "gyldigTil": "1975-03-31",
+      "tilbagevirkende": false,
+      "krav": "Badeområde 0,5 m fra bassin/kar (1 m fra bruser), til 1,7 m: ingen afbrydere/stikkontakter. Uden for: isolerende kapsling, stikkontakter via RCD eller shaver. Ingen måler/tavle.",
+      "tjek": "Mål badeområdet.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (66)", "side": 62 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-placering@1975", "tjekpunkt": "bassin-placering", "punkt": "66",
+      "spoergsmaal": "Bassin: installation placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1975-04-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Område A: ingen afbrydere, stik, tavle, måler; montering IP55. Område B: ingen tavle/måler; kun shaverstik; IP20. Område C: IPX0 OK; stikkontakter via RCD eller shaver.",
+      "tjek": "Mål områderne.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (66)", "side": 62 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-placering@1994", "tjekpunkt": "bassin-placering", "punkt": "66",
+      "spoergsmaal": "Bassin: installation placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1994-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Område 0 og 1: kun SELV ≤ 12 V a.c./30 V d.c., kilden uden for 0 og 1 (i område 2 kun med RCD 30 mA type A foran). Område 0: ingen stik/afbrydere, IPX8. Område 1: koblingsudstyr/stik kun ved SELV, IPX4 (IPX5 ved spuling). Område 2: stik/afbrydere med SELV, RCD 30 mA type A eller separat kreds; IPX2 indendørs (IPX5 ved spuling).",
+      "tjek": "Mål områderne og se IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (66)", "side": 62 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-placering@2019", "tjekpunkt": "bassin-placering", "punkt": "66",
+      "spoergsmaal": "Bassin: installation placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Indendørs bassin, mindste IP: område 0 IPX8, område 1 IPX4, område 2 IPX2. Spules der under rengøring: område 0 IPX5/IPX8, område 1 og 2 IPX5.",
+      "tjek": "Se IP-mærkning i hvert område.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (66), tabel", "side": 63 }],
+      "noter": "Kontrolleret visuelt mod tabellen i Håndbogen s. 63."
+    },
+    {
+      "id": "bassin-brugsgenstande@1963", "tjekpunkt": "bassin-brugsgenstande", "punkt": "67",
+      "spoergsmaal": "Bassin: brugsgenstande placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1963-05-01", "gyldigTil": "1968-11-25",
+      "tilbagevirkende": false,
+      "krav": "Apparater (undt. vaskemaskine, centrifuge, hårtørrer, barbermaskine) fast tilsluttet. Metaldele jordet eller dobbeltisoleret (lamper over 2,2 m undtaget). Lysrør over 2,2 m eller IP44.",
+      "tjek": "Se apparaternes tilslutning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (67)", "side": 63 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-brugsgenstande@1968", "tjekpunkt": "bassin-brugsgenstande", "punkt": "67",
+      "spoergsmaal": "Bassin: brugsgenstande placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1968-11-26", "gyldigTil": "1975-03-31",
+      "tilbagevirkende": false,
+      "krav": "I badeområdet mindst IP44 (lamper IP23). Udenfor IP20.",
+      "tjek": "Se IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (67)", "side": 63 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-brugsgenstande@1975", "tjekpunkt": "bassin-brugsgenstande", "punkt": "67",
+      "spoergsmaal": "Bassin: brugsgenstande placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1975-04-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Område A: IPX4. Område B: IP2X hvis ikke direkte vandsprøjt. Område C: IPX0. Ingen varmeovne med synlige varmetråde i A, B, C.",
+      "tjek": "Se IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (67)", "side": 64 }],
+      "noter": ""
+    },
+    {
+      "id": "bassin-brugsgenstande@1994", "tjekpunkt": "bassin-brugsgenstande", "punkt": "67",
+      "spoergsmaal": "Bassin: brugsgenstande placeret rigtigt ift. vand?",
+      "rumTyper": ["svoemmebassin"], "gyldigFra": "1994-04-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Område 0 og 1: kun fastmonterede bassinapparater på SELV ≤ 12 V a.c./30 V d.c., kilden uden for 0, 1, 2; IPX8 / IPX5 (IPX4). Område 2: fx lamper med SELV, RCD 30 mA eller separat kreds; IPX2 (IPX5 ved spuling).",
+      "tjek": "Se apparater og IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.12 punkt (67)", "side": 64 }],
+      "noter": ""
+    }
+  ]
+}

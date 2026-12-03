@@ -1,0 +1,83 @@
+{
+  "emne": "bad",
+  "navn": "Badeværelse – placering i forhold til vand",
+  "regler": [
+    {
+      "id": "bad-placering@1950", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "1950-05-30", "gyldigTil": "1958-11-20",
+      "tilbagevirkende": false,
+      "krav": "Afbrydere mindst 1,9 m over gulv, hvis under 1 m vandret fra bruser/kar. Ingen stikkontakter. Lamper fast på loft/væg; ingen metallampetter.",
+      "tjek": "Mål afstande og højder.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33)", "side": 47 }],
+      "noter": ""
+    },
+    {
+      "id": "bad-placering@1958", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "1958-11-21", "gyldigTil": "1963-04-30",
+      "tilbagevirkende": false,
+      "krav": "Gælder også wc med gulvafløb. Ingen måler/tavle/sikringer. Afbrydere vandtætte eller planforsænkede. Stikkontakter vandtætte/planforsænkede, med jord eller højst 65 V, mindst 1,7 m over gulv. Andre apparater (undt. vaskemaskine, centrifuge, hårtørrer, barbermaskine) fast tilsluttet; metaldele jordet eller dobbeltisoleret (lamper over 2,2 m undtaget).",
+      "tjek": "Mål højder; se apparaternes tilslutning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33)", "side": 47 }],
+      "noter": ""
+    },
+    {
+      "id": "bad-placering@1963", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "1963-05-01", "gyldigTil": "1968-11-25",
+      "tilbagevirkende": false,
+      "krav": "Som 1958, men afbrydere af isolerende materiale og mindst 1,7 m over gulv eller mindst 1 m vandret fra kar/bruser. Lysrørsarmaturer mindst 2,2 m over gulv eller IP44.",
+      "tjek": "Mål højder og afstande.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33)", "side": 47 }],
+      "noter": ""
+    },
+    {
+      "id": "bad-placering@1968", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "1968-11-26", "gyldigTil": "1975-03-31",
+      "tilbagevirkende": false,
+      "krav": "Badeområde = 0,5 m fra kar, 1 m fra bruser, op til 1,7 m. Ingen afbrydere/stikkontakter i badeområdet; uden for: isolerende kapsling, stikkontakter via HFI/HPFI 30 mA eller shaver. Apparater i badeområdet mindst IP44 (lamper IP23). Ingen måler/tavle.",
+      "tjek": "Mål badeområdet og se RCD-beskyttelse af stikkontakter.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33)", "side": 48 }],
+      "noter": ""
+    },
+    {
+      "id": "bad-placering@1975", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "1975-04-01", "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Område A (0,5 m fra kar / 1 m fra bruser, til 1,7 m): ingen afbrydere/stik/tavle; apparater IPX4, monteringsmateriel IP55. Område B (+1,7 m): kun shaverstik; IP2X/IP20. Område C (resten): stikkontakter via HFI/HPFI eller shaver. Ingen varmeovne med synlige varmetråde i A, B, C.",
+      "tjek": "Mål områderne (se HB bilag 2-3) og placér materiellet.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33) inkl. uddrag af SR 1962 afsnit 7, 3. udg. 6.1.2", "side": 48 }],
+      "noter": ""
+    },
+    {
+      "id": "bad-placering@1994", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "1994-04-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Område 0: kun karudstyr, IPX7. Område 1: ingen stik; kun vandvarmer (og afløbspumpe fra 2003); IPX4. Område 2: ingen stik; kun vandvarmer, afløbspumpe, armaturer, ventilator, varme, boblebad; IPX4 (vaskemaskine IPX4 OK). Område 3: IPX0, men ingen stik over område 1/2. Tavle kun i område 3 med HPFI foran tavlen.",
+      "tjek": "Mål områderne (HB bilag 1-3) og se IP-mærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33)", "side": 49 }],
+      "noter": ""
+    },
+    {
+      "id": "bad-placering@2019", "tjekpunkt": "bad-placering", "punkt": "33",
+      "spoergsmaal": "Placering i forhold til vand (zoner) i orden?",
+      "rumTyper": ["bad"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Kun område 0, 1, 2. Område 0: kun fast tilsluttet udstyr til område 0, SELV ≤ 12 V a.c./30 V d.c., IPX7. Område 1: samledåser til udstyr i 0/1, SELV/PELV, fastmonteret udstyr tilladt af leverandøren; IPX4. Område 2: afbrydere og shaverstik OK, ingen stikkontakter; IPX4.",
+      "tjek": "Mål områderne (HB bilag 4). En fast skillevæg kræver værktøj at fjerne.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.5 punkt (33)", "side": 50 }],
+      "noter": ""
+    }
+  ]
+}

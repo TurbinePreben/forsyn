@@ -1,0 +1,68 @@
+{
+  "emne": "solceller-ladestander",
+  "navn": "Solceller og ladestander",
+  "regler": [
+    {
+      "id": "solceller-omfang@altid", "tjekpunkt": "solceller-omfang", "punkt": "6.1.1 nr. 7",
+      "spoergsmaal": "Er AC-siden fra inverter til tavle gennemgået?",
+      "rumTyper": ["solceller"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Paneler, invertere og DC-ledninger er ikke en del af eleftersynet. Gennemgå tilslutningen til bygningens installation (gruppe, tavle, kabel).",
+      "tjek": "Følg AC-kablet fra inverter til tavlen.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "6.1.1, nr. 7", "side": 22 }],
+      "noter": "Krav til selve solcelleanlægget er ikke indarbejdet – se docs/huller.md."
+    },
+    {
+      "id": "solceller-adskillelse@2019", "tjekpunkt": "solceller-adskillelse", "punkt": "60364-7-712",
+      "spoergsmaal": "Kan inverteren adskilles på både DC- og AC-siden?",
+      "rumTyper": ["solceller"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Der skal være midler til at adskille inverteren fra både DC- og AC-siden af hensyn til service.",
+      "tjek": "Find adskiller/afbryder på begge sider af inverteren.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "DS60364", "henvisning": "DS/HD 60364-7-712:2016, 712.537.2.101", "side": 712 }],
+      "noter": "Standardsamlingen 2026 indeholder 7-712:2016. Ældre krav (afsnit 6) er ikke indarbejdet."
+    },
+    {
+      "id": "ladestander-gruppe@2019", "tjekpunkt": "ladestander-gruppe", "punkt": "60364-7-722",
+      "spoergsmaal": "Har ladepunktet sin egen gruppe?",
+      "rumTyper": ["ladestander"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Særskilt kreds til elbilen; hvert ladepunkt på egen gruppe med overstrømsbeskyttelse (medmindre laderen selv har den krævede beskyttelse). Ladestik er højforbrug og tæller ikke som lysgruppe.",
+      "tjek": "Følg ladestanderens kabel til egen gruppe i tavlen.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "DS60364", "henvisning": "DS/HD 60364-7-722:2018+Ret.1+Ret.2:2022, 722.314.101", "side": 802 },
+        { "dokument": "DS60364", "henvisning": "DS/HD 60364-7-722, 722.533.101", "side": 806 },
+        { "dokument": "HB", "henvisning": "8.5.1 punkt (4)", "side": 33 }
+      ],
+      "noter": "Kun 2022-udgaven af 7-722 er tilgængelig; ældre udgaver er ikke kontrolleret."
+    },
+    {
+      "id": "ladestander-rcd@2019", "tjekpunkt": "ladestander-rcd", "punkt": "60364-7-722",
+      "spoergsmaal": "Er ladepunktet beskyttet af korrekt RCD?",
+      "rumTyper": ["ladestander"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Hvert ladepunkt: RCD mindst type A, højst 30 mA, der afbryder alle ledere. Ved stik efter IEC 62196 også beskyttelse mod DC-fejlstrøm (RCD type B, eller type A/F + RDC-DD), medmindre den er indbygget i laderen.",
+      "tjek": "Se RCD-type i tavlen og laderens datablad (6 mA DC-detektering).",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "DS60364", "henvisning": "DS/HD 60364-7-722, 722.531.3.101 og 722.531.3.1", "side": 805 }],
+      "noter": ""
+    },
+    {
+      "id": "ladestander-pe@2019", "tjekpunkt": "ladestander-pe", "punkt": "60364-7-722",
+      "spoergsmaal": "Er ladepunktets beskyttelsesleder i orden?",
+      "rumTyper": ["ladestander"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Stikkontakt-ladepunkter med jordkontakt til PE (medmindre separat kreds). Ingen PEN-leder i kredsen i TN-systemer. Ingen flytbare stikkontakter.",
+      "tjek": "Mål PE i ladepunktet; se kredsens lederopbygning.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "DS60364", "henvisning": "DS/HD 60364-7-722, 722.55.101.1 og 722.55.101.3", "side": 806 },
+        { "dokument": "DS60364", "henvisning": "DS/HD 60364-7-722, 722.312.2.1", "side": 802 }
+      ],
+      "noter": ""
+    }
+  ]
+}

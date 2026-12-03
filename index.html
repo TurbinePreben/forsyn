@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f7f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121516" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Forsyn og opslag i elregler – boligens elinstallation efter reglerne på udførelsestidspunktet.">
+  <title>Forsyn og opslag i elregler</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5e6e'/%3E%3Ctext x='16' y='22' font-family='Segoe UI,Arial' font-size='17' font-weight='600' text-anchor='middle' fill='white'%3EE%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="lib/jspdf.umd.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="spring" href="#indhold">Spring til indhold</a>
+  <header class="top">
+    <div class="top-indre">
+      <a class="ordmaerke" href="#/start" aria-label="Forsyn og opslag i elregler – start">Forsyn og opslag i elregler</a>
+      <div class="top-titel" id="top-titel"></div>
+      <nav class="top-nav" id="top-nav" aria-label="Forsyn og opslag i elregler"></nav>
+      <div class="top-handlinger">
+        <button class="knap lille primaer" id="knap-pdf" type="button" title="Hent rapporten som PDF" hidden>Hent PDF</button>
+        <button class="knap lille sekundaer" id="knap-gem" type="button" title="Gem forsynet som fil (JSON), så det kan åbnes igen senere" hidden><span class="knap-tekst-lang">Gem som fil</span><span class="knap-tekst-kort">Gem</span></button>
+        <button class="knap lille diskret" id="knap-visning" type="button" aria-pressed="false" title="Skift mellem telefon og fuld visning">Fuld visning</button>
+      </div>
+    </div>
+  </header>
+  <main id="indhold" tabindex="-1">
+    <p class="indlaeser">Indlæser regler …</p>
+  </main>
+  <nav class="bund-nav" id="bund-nav" aria-label="Forsyn og opslag i elregler"></nav>
+  <noscript><p class="indlaeser">Forsyn og opslag i elregler kræver JavaScript.</p></noscript>
+</body>
+</html>

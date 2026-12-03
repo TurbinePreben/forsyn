@@ -1,0 +1,105 @@
+{
+  "_beskrivelse": "Håndbogens svarmuligheder og karakterværdier (HB 6.5 og 8.4). Betegnelserne er Håndbogens egne. 'alvor' bruges til sortering (højere = mere alvorligt).",
+  "svarmuligheder": [
+    {
+      "id": "ok",
+      "haandbog": "Ja",
+      "betydning": "Forholdet er lovligt",
+      "app": "OK"
+    },
+    {
+      "id": "fejl",
+      "haandbog": "Nej",
+      "betydning": "Forholdet er ulovligt",
+      "app": "Fejl"
+    },
+    {
+      "id": "vedikke",
+      "haandbog": "UN",
+      "betydning": "Forholdet bør undersøges nærmere",
+      "app": "Ved ikke"
+    },
+    {
+      "id": "ir",
+      "haandbog": "IR",
+      "betydning": "Forholdet er ikke relevant",
+      "app": "Ikke relevant"
+    }
+  ],
+  "kategorier": [
+    {
+      "id": "ulovlig",
+      "navn": "Ulovlige elinstallationer",
+      "kort": "Ulovlig",
+      "forklaring": "Lever ikke op til de krav der gjaldt da installationen blev udført. Fare på længere sigt.",
+      "alvor": 2,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karakterskalaen",
+          "side": 25
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karaktersystemet",
+          "side": 26
+        }
+      ]
+    },
+    {
+      "id": "stoed",
+      "navn": "Ulovligt forhold, Risiko for stød",
+      "kort": "Risiko for stød",
+      "forklaring": "Ulovlig installation med risiko for elektrisk stød. Kan allerede på kort sigt give alvorlig fare.",
+      "alvor": 3,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karakterskalaen",
+          "side": 25
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karaktersystemet",
+          "side": 26
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "navn": "Ulovligt forhold, Risiko for brand",
+      "kort": "Risiko for brand",
+      "forklaring": "Ulovlig installation med risiko for brand. Kan allerede på kort sigt give alvorlig fare.",
+      "alvor": 3,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karakterskalaen",
+          "side": 25
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karaktersystemet",
+          "side": 26
+        }
+      ]
+    },
+    {
+      "id": "UN",
+      "navn": "UN – Undersøges nærmere",
+      "kort": "Undersøges nærmere",
+      "forklaring": "Kan ikke afgøres på stedet og bør undersøges nærmere. Bruges sparsomt. I appen svarer det til status 'Ved ikke'.",
+      "alvor": 1,
+      "erStatus": "vedikke",
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "6.5 Karakterskalaen og 'Brugen af UN'",
+          "side": 25
+        }
+      ]
+    }
+  ],
+  "standardKategori": "ulovlig",
+  "_standardKategori": "Håndbogen angiver ikke en standardkategori pr. kontrolpunkt (de foreslåede fejltekster ligger i indberetningssystemet, ikke i Håndbogen). Grundkategorien for et 'Nej' er derfor 'Ulovlige elinstallationer'; vælg selv stød/brand. En regel kan have sin egen standardKategori, hvis en kilde angiver den. Se docs/huller.md og docs/beslutninger.md."
+}

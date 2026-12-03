@@ -1,0 +1,591 @@
+{
+  "emne": "tavle",
+  "navn": "Tavle",
+  "regler": [
+    {
+      "id": "tavle-tilgaengelig@1967",
+      "tjekpunkt": "tavle-tilgaengelig",
+      "punkt": "1",
+      "spoergsmaal": "Er tavlen let tilgængelig for betjening?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1967-01-01",
+      "gyldigTil": "2019-06-30",
+      "praecision": "aar",
+      "tilbagevirkende": false,
+      "krav": "Gruppeafbrydere/tavle skal være let tilgængelige: betjenes uden stige og ikke spærret af oplag i skab. Normalt 0,7 m fri plads foran (reelt krav ved tavle over 1 m).",
+      "tjek": "Se om tavlen kan nås og betjenes frit, og at skab/oplag ikke spærrer.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (1)",
+          "side": 32
+        }
+      ],
+      "noter": "Håndbogen angiver kun årstallet 1967."
+    },
+    {
+      "id": "tavle-tilgaengelig@2019",
+      "tjekpunkt": "tavle-tilgaengelig",
+      "punkt": "1",
+      "spoergsmaal": "Er tavlen let tilgængelig for betjening?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Let tilgængelig. Normalt 1 m friplads foran i hele tavlens bredde og op til mindst 2 m (reelt krav ved tavle over 1 m; målerramme tælles med).",
+      "tjek": "Mål friplads foran tavlen, hvis tavlen (inkl. målerramme) er over 1 m bred eller høj.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (1)",
+          "side": 32
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-placering@1967",
+      "tjekpunkt": "tavle-placering",
+      "punkt": "1",
+      "spoergsmaal": "Er tavlen placeret korrekt i forhold til boligen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1967-01-01",
+      "gyldigTil": "1974-12-31",
+      "praecision": "aar",
+      "betingelser": {
+        "boligtyper": [
+          "etagebolig"
+        ]
+      },
+      "tilbagevirkende": false,
+      "krav": "I etageejendomme med adskilte lejligheder: gruppeafbryder og sikringer i eller ved lejligheden, højst én etage forskudt.",
+      "tjek": "Find tavlens placering i forhold til lejligheden.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (1), Placering i boligen",
+          "side": 32
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-placering@1975",
+      "tjekpunkt": "tavle-placering",
+      "punkt": "1",
+      "spoergsmaal": "Er tavlen placeret korrekt i forhold til boligen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1975-01-01",
+      "gyldigTil": "2002-12-31",
+      "praecision": "aar",
+      "tilbagevirkende": false,
+      "krav": "Gruppetavlen skal sidde i boligen eller i et rum der hører til boligen – ikke et sted man kun når via fællesarealer.",
+      "tjek": "Kontrollér at tavlen kan nås fra boligen uden at gå gennem trappe/fællesgang.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (1), Placering i boligen",
+          "side": 32
+        }
+      ],
+      "noter": "Håndbogen angiver kun årstallet 1975."
+    },
+    {
+      "id": "tavle-placering@2003",
+      "tjekpunkt": "tavle-placering",
+      "punkt": "1",
+      "spoergsmaal": "Er tavlen placeret korrekt i forhold til boligen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2003-01-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Beskyttelsesudstyr i den bolig det hører til; højst 2,2 m over gulv og mindst 1 m over gulv eller i aflåseligt skab.",
+      "tjek": "Mål højden på gruppeafbrydere/RCD. Under 1 m: skal være i aflåseligt skab.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (1), Placering i boligen",
+          "side": 32
+        },
+        {
+          "dokument": "AFS6",
+          "henvisning": "801.513",
+          "side": 344
+        }
+      ],
+      "noter": "Afsnit 6 måtte bruges fra 1.7.2001 og var obligatorisk fra 1.1.2003."
+    },
+    {
+      "id": "tavle-placering@2019",
+      "tjekpunkt": "tavle-placering",
+      "punkt": "1",
+      "spoergsmaal": "Er tavlen placeret korrekt i forhold til boligen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Beskyttelsesudstyr i boligen (eller rum der hører til, ikke kun via fællesareal); højst 2,2 m over gulv; under 1 m kun i aflåseligt skab.",
+      "tjek": "Mål højden og se adgangsvejen.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 55, stk. 1-3",
+          "side": 6
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-kapsling@altid",
+      "tjekpunkt": "tavle-kapsling",
+      "punkt": "2",
+      "spoergsmaal": "Er tavlekapslingen intakt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": null,
+      "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Låger, afdækninger og kapsling fastsiddende og hele; ubenyttede åbninger blændet. Åbninger op til 12,5 mm accepteres.",
+      "tjek": "Se efter løse/manglende afdækninger og åbne pladser uden blænd.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (2)",
+          "side": 32
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-kapsling@1994",
+      "tjekpunkt": "tavle-kapsling",
+      "punkt": "2",
+      "spoergsmaal": "Er tavlekapslingen intakt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1994-04-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Ydre overflader mindst IP2XC/IP3X. Bagplade krævet; åbninger ved ledningsindføring højst 12,5 mm. Ubenyttede åbninger blændet.",
+      "tjek": "Prøv med 2,5 mm prøvepind ved åbninger; se bagplade og indføringer.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (2)",
+          "side": 32
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-kapsling@2019",
+      "tjekpunkt": "tavle-kapsling",
+      "punkt": "2",
+      "spoergsmaal": "Er tavlekapslingen intakt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Mindst IP2XC eller som tavlen er mærket – også bagpladen. Ubenyttede åbninger blændet.",
+      "tjek": "Se tavlens mærkning og kontrollér front og bagplade.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (2)",
+          "side": 32
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-maerkning@1963",
+      "tjekpunkt": "tavle-maerkning",
+      "punkt": "3",
+      "spoergsmaal": "Er tavlen opmærket korrekt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1963-05-01",
+      "gyldigTil": "1967-08-21",
+      "tilbagevirkende": false,
+      "krav": "Kan grupperne forveksles, skal gruppeafbrydere/sikringer være mærket med hvad de forsyner.",
+      "tjek": "Se om grupperne er mærket.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (3)",
+          "side": 33
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-maerkning@1967",
+      "tjekpunkt": "tavle-maerkning",
+      "punkt": "3",
+      "spoergsmaal": "Er tavlen opmærket korrekt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1967-08-22",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Gruppemærkning hvor forveksling er mulig, og mærkning af største tilladte sikringsstørrelse.",
+      "tjek": "Se efter gruppemærkning og max-sikring på tavlen.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (3)",
+          "side": 33
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-maerkning@2019",
+      "tjekpunkt": "tavle-maerkning",
+      "punkt": "3",
+      "spoergsmaal": "Er tavlen opmærket korrekt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Entydig mærkning af hvad hvert koblings-/beskyttelsesudstyr betjener (undtagen hvor forveksling er umulig) og holdbar mærkning af største tilladte sikring.",
+      "tjek": "Sammenhold mærkning med faktiske grupper.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (3)",
+          "side": 33
+        },
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 30 og § 31",
+          "side": 3
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "lysgrupper@1950",
+      "tjekpunkt": "lysgrupper",
+      "punkt": "4",
+      "spoergsmaal": "Er der det krævede antal lysgrupper?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1950-01-01",
+      "gyldigTil": "1975-03-31",
+      "tilbagevirkende": false,
+      "krav": "Antal lysgrupper mindst lig (antal beboelsesrum inkl. soveværelser/kamre over 6 m² + køkken) / 4.",
+      "tjek": "Tæl rum og lysgrupper.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (4)",
+          "side": 33
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "lysgrupper@1975",
+      "tjekpunkt": "lysgrupper",
+      "punkt": "4",
+      "spoergsmaal": "Er der det krævede antal lysgrupper?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "1983-12-31",
+      "tilbagevirkende": false,
+      "krav": "1 lysgruppe pr. 50 m². En to-/trefaset gruppe tæller som 2/3 grupper.",
+      "tjek": "Boligareal / 50, rundet op, sammenholdt med antal lysgrupper.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (4)",
+          "side": 33
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "lysgrupper@1984",
+      "tjekpunkt": "lysgrupper",
+      "punkt": "4",
+      "spoergsmaal": "Er der det krævede antal lysgrupper?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1984-01-01",
+      "gyldigTil": "2002-12-31",
+      "tilbagevirkende": false,
+      "krav": "1 lysgruppe pr. 50 m². Fordeling skal passe til boligens størrelse (konkret vurdering).",
+      "tjek": "Boligareal / 50 sammenholdt med antal lysgrupper.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (4)",
+          "side": 33
+        }
+      ],
+      "noter": "At flerfasede grupper tæller som én efter 1.1.1984 er udledt af Håndbogen (reglen om 2/3 gjaldt kun til 1.1.1984)."
+    },
+    {
+      "id": "lysgrupper@2003",
+      "tjekpunkt": "lysgrupper",
+      "punkt": "4",
+      "spoergsmaal": "Er der det krævede antal lysgrupper?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2003-01-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Lysgrupper mindst boligareal (BBR) / 50, dog mindst 2. To-/trefaset gruppe tæller som én.",
+      "tjek": "BBR-areal / 50, mindst 2.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (4)",
+          "side": 33
+        },
+        {
+          "dokument": "AFS6",
+          "henvisning": "801.314",
+          "side": 344
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "lysgrupper@2019",
+      "tjekpunkt": "lysgrupper",
+      "punkt": "4",
+      "spoergsmaal": "Er der det krævede antal lysgrupper?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Grupper til stikkontakter/belysning mindst BBR-areal / 50, dog mindst 2. Flerfaset gruppe = én. Grupper til højforbrug (komfur, ovn, elbil m.m.) tæller ikke med.",
+      "tjek": "Tæl kun 'lysgrupper'; se bort fra højforbrugsgrupper.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (4)",
+          "side": 33
+        },
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 56",
+          "side": 6
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "sikringer@altid",
+      "tjekpunkt": "sikringer",
+      "punkt": "9",
+      "spoergsmaal": "Er der anvendt sikringer svarende til elinstallationen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": null,
+      "gyldigTil": "2002-12-31",
+      "tilbagevirkende": false,
+      "krav": "Rigtige sikringer i holderne; mærkestrøm ikke over mærket max og passende til tværsnittet; ingen tegn på overbelastning.",
+      "tjek": "Se pasringe/bundkontakter, automatsikringers størrelse, misfarvning og mange brugte sikringer.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (9)",
+          "side": 34
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "sikringer@2003",
+      "tjekpunkt": "sikringer",
+      "punkt": "9",
+      "spoergsmaal": "Er der anvendt sikringer svarende til elinstallationen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2003-01-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Som altid: korrekt sikring ift. mærkning og tværsnit. Boliger, PVC-kabler (Cu): 1,5 mm² ≤ 13 A, 2,5 ≤ 20 A, 4 ≤ 25 A, 6 ≤ 32 A, 10 ≤ 50 A, 16 ≤ 63 A (tabel 801 A, med dens betingelser).",
+      "tjek": "Sammenhold sikringsstørrelse og tværsnit. Tabellen gælder ikke for kabler belastet over halv mærkestrøm i over 3 timer eller tæt ved varmekilder.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (9)",
+          "side": 34
+        },
+        {
+          "dokument": "AFS6",
+          "henvisning": "801.433A, tabel 801 A",
+          "side": 343
+        }
+      ],
+      "noter": "Tabel 801 A er fra afsnit 6 (fra 1.7.2001 frivilligt, 1.1.2003 obligatorisk)."
+    },
+    {
+      "id": "sikringer@2019",
+      "tjekpunkt": "sikringer",
+      "punkt": "9",
+      "spoergsmaal": "Er der anvendt sikringer svarende til elinstallationen?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Dimensioneret efter de generelle regler (temperatur, oplægning, samlet fremføring). Vejledende (Cu, XLPE 90 °C, 4 samlede kredse): 1,5 mm² ≤ 10 A, 2,5 ≤ 13 A, 4 ≤ 16 A, 6 ≤ 20 A, 10 ≤ 25 A.",
+      "tjek": "Større sikring end tabellen kan være OK efter faglig vurdering – noter begrundelsen.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (9), vejledende tabel",
+          "side": 35
+        }
+      ],
+      "noter": "Tabellen er vejledende (Erhvervsstyrelsen)."
+    },
+    {
+      "id": "jordforbindelse@1975",
+      "tjekpunkt": "jordforbindelse",
+      "punkt": "10",
+      "spoergsmaal": "Er der en virksom jordforbindelse?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "1975-04-01",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Virksomt jordingsanlæg: jordingsleder fra jordelektrode til jordklemme (eller dokumenteret ved måling).",
+      "tjek": "Se jordingsleder/jordklemme, eller mål kontinuitet fra hovedjordklemme til udvalgte punkter.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (10)",
+          "side": 35
+        }
+      ],
+      "noter": "Før 1.4.1975 var der ikke krav om beskyttelsesleder og dermed ikke om jordingsleder. Findes der alligevel en jordingsleder, bør den testes (HB s. 36)."
+    },
+    {
+      "id": "jordforbindelse@2019",
+      "tjekpunkt": "jordforbindelse",
+      "punkt": "10",
+      "spoergsmaal": "Er der en virksom jordforbindelse?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Virksomt jordingsanlæg. Udvides en installation uden PE med mere end 2 tilslutningssteder, skal der fremføres virksom PE til de nye – uanset boligens alder.",
+      "tjek": "Se jordingsleder/jordklemme eller mål.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (10)",
+          "side": 35
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "pe-farve@1974",
+      "tjekpunkt": "pe-farve",
+      "punkt": "10",
+      "spoergsmaal": "Har beskyttelses- og jordingsledere korrekt farve?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "1974-01-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Beskyttelsesledere, PE-ledere og jordingsledere er grøn/gule. Før 1974 typisk røde.",
+      "tjek": "Se ledernes farve i tavle og dåser.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (10)",
+          "side": 35
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "spd@2019",
+      "tjekpunkt": "spd",
+      "punkt": "10a",
+      "spoergsmaal": "Er der SPD (type 2) ved forsyningspunktet?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2019-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Type 2 SPD i tavlen, medmindre en undtagelse gælder: tæt bymiljø, risikovurdering uden krav (DS 60364-4-443), simpel installation (værdi ≤ 5 × SPD-pris) eller udvidelse af installation fra før 1.7.2019.",
+      "tjek": "Se efter SPD i tavlen; ellers vurdér undtagelserne (svar IR hvis en undtagelse gælder).",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.1 punkt (10a)",
+          "side": 36
+        }
+      ],
+      "noter": ""
+    }
+  ]
+}

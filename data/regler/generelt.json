@@ -1,0 +1,90 @@
+{
+  "emne": "generelt",
+  "navn": "Generelle forhold",
+  "regler": [
+    {
+      "id": "fastgjort@altid", "tjekpunkt": "fastgjort", "punkt": "77",
+      "spoergsmaal": "Er alt materiel fastgjort?",
+      "rumTyper": ["generelt"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Kabler, rør, afbrydere, stikkontakter og dåser forsvarligt fastgjort til bygningsdele – ikke til fremmede rørsystemer. Også over nedtagelige lofter og i loftsrum.",
+      "tjek": "Se løse kabler og dåser på loft og i kælder.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.14 punkt (77)", "side": 68 }],
+      "noter": ""
+    },
+    {
+      "id": "laag-daaser@altid", "tjekpunkt": "laag-daaser", "punkt": "78",
+      "spoergsmaal": "Låg på dåser og rosetter?",
+      "rumTyper": ["generelt"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Dåser og rosetter har låg. Som udgangspunkt IPX2 – ingen åbninger over 12,5 mm når de er monteret.",
+      "tjek": "Se efter manglende låg og store åbninger.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.14 punkt (78)", "side": 68 }],
+      "noter": "Håndbogen angiver ingen standardkategori. Åbne dåser kan give adgang til spændingsførende dele – overvej Risiko for stød."
+    },
+    {
+      "id": "ledningsmateriel@altid", "tjekpunkt": "ledningsmateriel", "punkt": "79",
+      "spoergsmaal": "Rigtigt ledningsmateriel i fast installation?",
+      "rumTyper": ["generelt", "indbygning"], "gyldigFra": null, "gyldigTil": "1994-03-31",
+      "tilbagevirkende": false,
+      "krav": "Fast installation mindst 1,5 mm²; tilledninger mindst 0,75 mm². Tilledninger (bøjelige < 1,5 mm²) må ikke erstatte fast installation, skal slutte i samme rum, ikke gennem vægge/lofter, ikke udsat (gulv, under møbler, døråbninger), ingen fritsiddende muffer, og være aflastet.",
+      "tjek": "Følg forlængerledninger og tilledninger.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.14 punkt (79)", "side": 69 },
+        { "dokument": "HB", "henvisning": "8.5.13 punkt (76)", "side": 68 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "ledningsmateriel@1994", "tjekpunkt": "ledningsmateriel", "punkt": "79",
+      "spoergsmaal": "Rigtigt ledningsmateriel i fast installation?",
+      "rumTyper": ["generelt", "indbygning"], "gyldigFra": "1994-04-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Som før, men bøjelige ledninger på mindst 1,5 mm² må bruges som fast installation. Renoverede klemlisteinstallationer: egnet materiel, grundisolerede ledere under holdere højst 300 mm fra hinanden, ikke i berøring med kanalen.",
+      "tjek": "Følg forlængerledninger og tilledninger; se klemlister.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.14 punkt (79)", "side": 69 },
+        { "dokument": "HB", "henvisning": "8.5.13 punkt (76)", "side": 68 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "mekanisk-overlast@altid", "tjekpunkt": "mekanisk-overlast", "punkt": "80",
+      "spoergsmaal": "Er installationen beskyttet mod mekanisk overlast?",
+      "rumTyper": ["generelt"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Synlige rør, ledninger, kabler og materiel uden tegn på overlast eller skader der forringer sikkerheden.",
+      "tjek": "Se efter knuste dåser, beskadigede kabler og afskallet isolation.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.14 punkt (80)", "side": 69 }],
+      "noter": ""
+    },
+    {
+      "id": "samlinger-daaser@altid", "tjekpunkt": "samlinger-daaser", "punkt": "81",
+      "spoergsmaal": "Er samlinger anbragt i dåser?",
+      "rumTyper": ["generelt"], "gyldigFra": null, "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Samlinger i egnede dåser/kapslinger med passende IP. Dåser efter fabrikantens anvisning (anviste indføringer). Tilledninger ikke samlet med fritsiddende muffer eller snoning; aflastet.",
+      "tjek": "Mistanke om skjulte samlinger (fx nye lofter): svar UN/Ved ikke med bemærkning.",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.14 punkt (81)", "side": 70 }],
+      "noter": ""
+    },
+    {
+      "id": "aendret-anvendelse@2017", "tjekpunkt": "aendret-anvendelse", "punkt": "BEK 1082 § 26",
+      "spoergsmaal": "Er installationen tilpasset rummets nuværende anvendelse?",
+      "rumTyper": ["generelt"], "gyldigFra": "2017-07-01", "gyldigTil": null,
+      "delTyper": ["tilbygning", "kaelder", "udhus", "bad", "koekken", "andet"],
+      "tilbagevirkende": false,
+      "krav": "Skifter et område anvendelse (fx kælder eller udhus til beboelse), skal installationen i hele området tilpasses den nye anvendelse.",
+      "tjek": "Vurdér rummet efter dets nuværende brug (fx stikkontaktantal og PE som beboelsesrum).",
+      "standardKategori": null,
+      "kilder": [{ "dokument": "BEK1082", "henvisning": "§ 26", "side": 3 }],
+      "noter": ""
+    }
+  ]
+}

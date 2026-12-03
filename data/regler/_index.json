@@ -1,0 +1,17 @@
+{
+  "_beskrivelse": "Liste over regelfiler i den rækkefølge tjekpunkterne vises. Tilføjer du en ny fil i data/regler/, skal den også stå her (validatoren tjekker det).",
+  "filer": [
+    "tavle.json",
+    "fejlstroem.json",
+    "stikkontakter-antal.json",
+    "beskyttelsesleder.json",
+    "daaser.json",
+    "bad.json",
+    "lavvolt-og-armaturer.json",
+    "udendoers-sauna-faelles-elvarme.json",
+    "svoemmebassin.json",
+    "generelt.json",
+    "aendringer.json",
+    "solceller-ladestander.json"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "emne": "aendringer",
+  "navn": "Ændringer af eksisterende installation",
+  "regler": [
+    {
+      "id": "aendring-maerkevaerdi@2017",
+      "tjekpunkt": "aendring-maerkevaerdi",
+      "punkt": "BEK 1082 § 62",
+      "spoergsmaal": "Kan det eksisterende materiel bære udvidelsen?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "delTyper": [
+        "tilbygning",
+        "tavle",
+        "bad",
+        "koekken",
+        "udhus",
+        "kaelder",
+        "udendoers",
+        "solceller",
+        "ladestander",
+        "andet"
+      ],
+      "tilbagevirkende": false,
+      "krav": "Eksisterende materiel der får ekstra belastning skal have tilstrækkelig mærkeværdi, og jording/udligning skal være tilstrækkelig for udvidelsen.",
+      "tjek": "Se stikledning, hovedsikring, gruppe og jording i forhold til den nye belastning.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 62",
+          "side": 7
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "aendring-pe-to@2017",
+      "tjekpunkt": "aendring-pe-to",
+      "punkt": "BEK 1082 § 63",
+      "spoergsmaal": "Er udvidelsen uden beskyttelsesleder lovlig?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "delTyper": [
+        "tilbygning",
+        "bad",
+        "koekken",
+        "udhus",
+        "kaelder",
+        "udendoers",
+        "andet"
+      ],
+      "tilbagevirkende": false,
+      "krav": "PE må kun udelades, hvis udvidelsen/ændringen er højst 2 tilslutningssteder, den eksisterende installation ikke har PE, og udvidelsen er beskyttet af RCD højst 30 mA.",
+      "tjek": "Tæl nye tilslutningssteder uden PE og kontrollér RCD.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 63",
+          "side": 7
+        },
+        {
+          "dokument": "HB",
+          "henvisning": "8.5.2 punkt (12)",
+          "side": 37
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "aendring-koekken-to@2017",
+      "tjekpunkt": "aendring-koekken-to",
+      "punkt": "BEK 1082 § 66",
+      "spoergsmaal": "Er nye køkkenstikkontakter uden fordeling på to grupper højst to?",
+      "rumTyper": [
+        "koekken"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "delTyper": [
+        "koekken",
+        "tilbygning",
+        "andet"
+      ],
+      "tilbagevirkende": false,
+      "krav": "Et eksisterende køkken må udvides med op til 2 nye stikkontakter uden at de fordeles på 2 grupper. Flere nye kræver fordeling.",
+      "tjek": "Tæl nye stikkontakter og deres grupper.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 66",
+          "side": 7
+        }
+      ],
+      "noter": "Lempelse – brug den hvis køkkenet kun er udvidet."
+    },
+    {
+      "id": "aendring-ingen-forringelse@2017",
+      "tjekpunkt": "aendring-ingen-forringelse",
+      "punkt": "BEK 1082 § 67",
+      "spoergsmaal": "Har ændringen forringet sikkerheden?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "delTyper": [
+        "tilbygning",
+        "tavle",
+        "bad",
+        "koekken",
+        "udhus",
+        "kaelder",
+        "udendoers",
+        "solceller",
+        "ladestander",
+        "andet"
+      ],
+      "tilbagevirkende": false,
+      "krav": "En ændring må ikke forringe sikkerheden i den eksisterende installation.",
+      "tjek": "Svar OK hvis ændringen ikke har gjort noget mindre sikkert (fx fjernet RCD, overbelastet gruppe).",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 67",
+          "side": 7
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "tavle-aendring-fejlbeskyttelse@2017",
+      "tjekpunkt": "tavle-aendring-fejlbeskyttelse",
+      "punkt": "BEK 1082 §§ 69-70",
+      "spoergsmaal": "Er tavleudvidelsen fejlbeskyttet korrekt?",
+      "rumTyper": [
+        "tavle"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "delTyper": [
+        "tavle"
+      ],
+      "tilbagevirkende": false,
+      "krav": "Udvides en fejlbeskyttet tavle, skal udvidelsen også være fejlbeskyttet. En tavle uden fejlbeskyttelse ændret inden for kapslingen kræver ikke fejlbeskyttelse. Nye tavlefelter kan beskyttes ved totalisolation.",
+      "tjek": "Se om de nye felter/grupper er omfattet af RCD eller totalisolation.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§§ 69-70",
+          "side": 7
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "klasse1-uden-pe@2017",
+      "tjekpunkt": "klasse1-uden-pe",
+      "punkt": "BEK 1082 § 73",
+      "spoergsmaal": "Er klasse I-materiel i installation uden PE beskyttet af RCD 30 mA?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2017-07-01",
+      "gyldigTil": null,
+      "tilbagevirkende": true,
+      "krav": "Klasse I-materiel må kun tilsluttes en installation uden virksom PE, hvis installationen er beskyttet af RCD højst 30 mA (ikke materiel der kræver PE for at være sikkert, og ikke elektromedicinsk udstyr).",
+      "tjek": "I grupper uden PE: kontrollér RCD 30 mA.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK1082",
+          "henvisning": "§ 73",
+          "side": 7
+        }
+      ],
+      "noter": "BEK 1082 kap. 5 handler om eksisterende installationer og gælder derfor uanset installationens alder.",
+      "delTyper": [
+        "hovedhus"
+      ]
+    },
+    {
+      "id": "pindjord@2008",
+      "tjekpunkt": "pindjord-sidejord",
+      "punkt": "BEK 693/2008",
+      "spoergsmaal": "Er stikkontakter med pindjord/sidejord installeret korrekt?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2008-07-01",
+      "gyldigTil": "2011-11-14",
+      "tilbagevirkende": false,
+      "krav": "Stikkontakter med pindjord: tilsluttet virksom PE og beskyttet af HPFI – eller separat strømkreds. Undtagelsen for boliger opført før 1975 gælder ikke for pindjord.",
+      "tjek": "Findes der 'schuko'/pindjord-stikkontakter: mål PE og kontrollér HPFI.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "BEK693",
+          "henvisning": "§ 1, nr. 6-7; § 3, stk. 2",
+          "side": 2
+        }
+      ],
+      "noter": "Pindjord-reglerne gjaldt fra 1.7.2008 uden overgangsperiode (BEK 693 § 3, stk. 2)."
+    },
+    {
+      "id": "pindjord@2011",
+      "tjekpunkt": "pindjord-sidejord",
+      "punkt": "Afsnit 6C",
+      "spoergsmaal": "Er stikkontakter med pindjord/sidejord installeret korrekt?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2011-11-15",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Stikkontakter med pindjord eller sidejord: virksom PE og HPFI – eller separat strømkreds. Undtagelsen for boliger før 1975 gælder ikke. Stikkontakt i dåse som stikkontaktfabrikanten angiver som egnet.",
+      "tjek": "Mål PE og kontrollér HPFI ved pindjord/sidejord.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "AFS6C",
+          "henvisning": "817.471.2.1.4 og 817.801.471.2",
+          "side": 6
+        },
+        {
+          "dokument": "AFS6C",
+          "henvisning": "817.133.1",
+          "side": 4
+        }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "installationsstik@2010",
+      "tjekpunkt": "installationsstik",
+      "punkt": "Afsnit 6D",
+      "spoergsmaal": "Er installationsstikforbindelser anbragt korrekt?",
+      "rumTyper": [
+        "generelt"
+      ],
+      "gyldigFra": "2010-10-15",
+      "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Installationsstik (EN 61535) må kun sidde i kapsling der kræver værktøj, mindst 2,5 m over gulv eller i bygningshulrum. Fastgjort, tilgængelige bag dæksel, og kun i IP20-områder (ellers helt indbygget i kapsling med krævet IP).",
+      "tjek": "Se installationsstik over lofter og i skunke.",
+      "standardKategori": null,
+      "kilder": [
+        {
+          "dokument": "AFS6D",
+          "henvisning": "4.1-4.5",
+          "side": 3
+        }
+      ],
+      "noter": "Før 15.10.2010 er der ikke fundet regler, der tillod installationsstik i fast installation."
+    }
+  ]
+}

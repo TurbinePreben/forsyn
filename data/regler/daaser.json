@@ -1,0 +1,99 @@
+{
+  "emne": "daaser",
+  "navn": "Dåser bag kontakter og lampeudtag",
+  "regler": [
+    {
+      "id": "daaser-kontakter@1939", "tjekpunkt": "daaser-kontakter", "punkt": "13",
+      "spoergsmaal": "Dåser bag kontakter – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "1939-04-01", "gyldigTil": "1977-06-30",
+      "tilbagevirkende": false,
+      "krav": "Kontakter på dåse eller underlag (fx træklods). Undtagelse: i gerigt uden dåse, hvis der ikke er muffesamlinger. 14.10.1966–31.12.1969 også i pladevægge uden dåse (uden muffer).",
+      "tjek": "Adskil stikprøver. Samlemuffer bag kontakter har aldrig været tilladt.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (13); tilsvarende (18), (24), (30), (37), (69)", "side": 37 }
+      ],
+      "noter": "Gerigtkontakter uden dåse må udskiftes (fx minitangent til fuga) uden at der laves dåse, og en ekstra stikkontakt må sættes under en eksisterende afbryder – uden samlemuffer."
+    },
+    {
+      "id": "daaser-kontakter@1977", "tjekpunkt": "daaser-kontakter", "punkt": "13",
+      "spoergsmaal": "Dåser bag kontakter – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "1977-07-01", "gyldigTil": "2002-12-31",
+      "tilbagevirkende": false,
+      "krav": "Kontakter på dåse eller underlag. Grønne dåser i lette vægge accepteres, hvis de er forsvarligt fastgjort og ikke gennembrudt af søm/skruer.",
+      "tjek": "Adskil stikprøver. Ingen samlemuffer bag kontakter.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (13); tilsvarende (18), (24), (30), (37), (69)", "side": 37 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "daaser-kontakter@2003", "tjekpunkt": "daaser-kontakter", "punkt": "13",
+      "spoergsmaal": "Dåser bag kontakter – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "2003-01-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Dåse bag kontakter. Intet brændbart materiale mellem dåse og kontakt – brug isolerende afstandsring. SV-dåser i brændbart materiale kun med spændringe efter fabrikantens anvisning.",
+      "tjek": "Adskil stikprøver i trævægge/-paneler. Skruer gennem dåsen kun i dåsens egne skruehuller.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (13); tilsvarende (18), (24), (30), (37), (69)", "side": 38 },
+        { "dokument": "HB", "henvisning": "8.4 (dåser og skruer)", "side": 31 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "daaser-lampeudtag@1939", "tjekpunkt": "daaser-lampeudtag", "punkt": "14",
+      "spoergsmaal": "Dåser ved lampeudtag – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "1939-04-01", "gyldigTil": "1963-04-30",
+      "tilbagevirkende": false,
+      "krav": "Gruppeledning til lampested afsluttet i dåse, lampeudtag med egen dåse eller roset.",
+      "tjek": "Tag stikprøver af lampeudtag.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (14); tilsvarende (19), (25), (31), (38), (70)", "side": 38 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "daaser-lampeudtag@1963", "tjekpunkt": "daaser-lampeudtag", "punkt": "14",
+      "spoergsmaal": "Dåser ved lampeudtag – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "1963-05-01", "gyldigTil": "2002-12-31",
+      "tilbagevirkende": false,
+      "krav": "Afsluttet i dåse/udtag/roset og med faste klemmer (ikke krav ved lampe fastmonteret direkte efter fabrikant). Op til 12,5 mm mellem dåse og loft og forfra-dåser med 50×50 mm udtag/63 mm ramme accepteres, hvis håndværksmæssigt forsvarligt.",
+      "tjek": "Se faste klemmer og dåsens afstand til loftsbeklædningen.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (14); tilsvarende (19), (25), (31), (38), (70)", "side": 38 }
+      ],
+      "noter": "Grønne dåser eller SV-dåser i lofter accepteres indtil 1.1.2003, hvis forsvarligt fastgjort og ikke gennembrudt."
+    },
+    {
+      "id": "daaser-lampeudtag@2003", "tjekpunkt": "daaser-lampeudtag", "punkt": "14",
+      "spoergsmaal": "Dåser ved lampeudtag – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "2003-01-01", "gyldigTil": "2019-06-30",
+      "tilbagevirkende": false,
+      "krav": "Faste klemmer. Intet brændbart (fx træloft) mellem dåse og lampeudtag – isolerende afstandsring. Forfra-dåser i loft kun hvis fabrikantens anvisning tillader det og er fulgt.",
+      "tjek": "Adskil lampeudtag i trælofter.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (14); tilsvarende (19), (25), (31), (38), (70)", "side": 38 }
+      ],
+      "noter": ""
+    },
+    {
+      "id": "daaser-lampeudtag@2019", "tjekpunkt": "daaser-lampeudtag", "punkt": "14",
+      "spoergsmaal": "Dåser ved lampeudtag – findes og monteret rigtigt?",
+      "rumTyper": ["beboelsesrum", "sekundaert", "koekken", "bad", "bryggers", "svoemmebassin"], "gyldigFra": "2019-07-01", "gyldigTil": null,
+      "tilbagevirkende": false,
+      "krav": "Som fra 2003. Tilslutning af løse lamper uden indgreb i fast installation: faste klemmer, DCL eller lampestik.",
+      "tjek": "Adskil lampeudtag; se klemmer/DCL.",
+      "standardKategori": null,
+      "kilder": [
+        { "dokument": "HB", "henvisning": "8.5.2 punkt (14)", "side": 38 },
+        { "dokument": "BEK1082", "henvisning": "§ 58", "side": 6 }
+      ],
+      "noter": ""
+    }
+  ]
+}

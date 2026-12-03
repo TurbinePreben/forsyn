@@ -1,0 +1,40 @@
+{
+  "_beskrivelse": "Deltyper (dele af installationen) og rumtyper. Rumtyperne følger Håndbogens rapportelementer (HB 8.2, s. 29-30) plus solceller og ladestander. 'standardRum' er de rum, der oprettes automatisk for en ny del; man kan selv tilføje og fjerne rum.",
+  "rumtyper": [
+    { "id": "tavle", "navn": "Tavle", "haandbog": "8.5.1 Tavler" },
+    { "id": "beboelsesrum", "navn": "Beboelsesrum", "haandbog": "8.5.2 Beboelsesrum: stue, soveværelse, børneværelse, entré, gang" },
+    { "id": "sekundaert", "navn": "Sekundært rum", "haandbog": "8.5.3 Sekundære rum: toilet, depotrum, loftsrum, skunkrum, krybekældre, garager, carport m.m." },
+    { "id": "koekken", "navn": "Køkken", "haandbog": "8.5.4 Køkken" },
+    { "id": "bad", "navn": "Badeværelse", "haandbog": "8.5.5 Badeværelse" },
+    { "id": "bryggers", "navn": "Bryggers", "haandbog": "8.5.6 Bryggers" },
+    { "id": "lavvolt", "navn": "Lavvoltinstallation", "haandbog": "8.5.7 Lavvoltinstallationer" },
+    { "id": "udenpaa", "navn": "Uden på bygningen", "haandbog": "8.5.8 Uden på bygningen" },
+    { "id": "sauna", "navn": "Sauna", "haandbog": "8.5.9 Sauna" },
+    { "id": "faelles", "navn": "Fællesinstallation", "haandbog": "8.5.10 Fællesinstallation" },
+    { "id": "elvarme", "navn": "Elvarme", "haandbog": "8.5.11 Elvarme" },
+    { "id": "svoemmebassin", "navn": "Svømmebassin, indendørs", "haandbog": "8.5.12 Svømmebassiner" },
+    { "id": "indbygning", "navn": "Indbygningsarmaturer 230 V", "haandbog": "8.5.13 Indbygningsarmaturer" },
+    { "id": "generelt", "navn": "Generelt", "haandbog": "8.5.14 Andre oplysninger, generelle forhold" },
+    { "id": "solceller", "navn": "Solceller (AC-side)", "haandbog": null },
+    { "id": "ladestander", "navn": "Ladestander", "haandbog": null }
+  ],
+  "deltyper": [
+    { "id": "hovedhus", "navn": "Hovedhus", "standardRum": ["tavle", "beboelsesrum", "koekken", "bad", "sekundaert", "generelt"], "aendring": false },
+    { "id": "tilbygning", "navn": "Tilbygning", "standardRum": ["beboelsesrum", "generelt"], "aendring": true },
+    { "id": "tavle", "navn": "Ny tavle / tavleudvidelse", "standardRum": ["tavle"], "aendring": true, "tavleSpoergsmaal": true },
+    { "id": "bad", "navn": "Renoveret bad", "standardRum": ["bad", "generelt"], "aendring": true },
+    { "id": "koekken", "navn": "Renoveret køkken", "standardRum": ["koekken", "generelt"], "aendring": true },
+    { "id": "udhus", "navn": "Udhus / garage", "standardRum": ["sekundaert", "udenpaa", "generelt"], "aendring": true },
+    { "id": "kaelder", "navn": "Kælder", "standardRum": ["sekundaert", "generelt"], "aendring": true },
+    { "id": "udendoers", "navn": "Udendørs", "standardRum": ["udenpaa"], "aendring": true },
+    { "id": "solceller", "navn": "Solceller", "standardRum": ["solceller", "generelt"], "aendring": true },
+    { "id": "ladestander", "navn": "Ladestander", "standardRum": ["ladestander", "generelt"], "aendring": true },
+    { "id": "andet", "navn": "Andet", "standardRum": ["generelt"], "aendring": true, "fritekst": true }
+  ],
+  "tavleAendring": [
+    { "id": "ny", "navn": "Ny tavle", "vurderesEfter": "delens år", "kilde": { "dokument": "BEK1082", "henvisning": "§ 25, stk. 1", "side": 3 } },
+    { "id": "inden", "navn": "Udvidet/ændret inden for eksisterende kapsling", "vurderesEfter": "tavlens oprindelige år", "kilde": { "dokument": "BEK1082", "henvisning": "§ 68, stk. 1", "side": 7 } },
+    { "id": "uden", "navn": "Udvidet uden for eksisterende kapsling", "vurderesEfter": "delens år (betragtes som ny tavle)", "kilde": { "dokument": "BEK1082", "henvisning": "§ 68, stk. 2", "side": 7 } },
+    { "id": "flyttet", "navn": "Flyttet", "vurderesEfter": "flytningsåret (delens år)", "kilde": { "dokument": "BEK1082", "henvisning": "§ 68, stk. 3; § 25, stk. 2", "side": 7 } }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "_beskrivelse": "Målegrænser med periode og kilde. 'graense.type': 'min' (værdi skal være >= vaerdi), 'max' (<= vaerdi), 'maxBroek' (<= taeller/naevner, hvor taeller/naevner kan være tal eller parameternavn), 'maxParam' (<= parameter), 'minParam' (>= parameter). Parametre (IdN_A, IdN_mA, Ia_A, U0_V) indtastes ved målingen. Uden grænse: appen viser 'Ingen grænse fundet'.",
+  "maalinger": [
+    { "id": "isolation", "navn": "Isolationsmodstand", "enhed": "MΩ", "decimaler": 2, "parametre": [] },
+    { "id": "pe_kontinuitet", "navn": "Kontinuitet af beskyttelsesleder", "enhed": "Ω", "decimaler": 2, "parametre": [] },
+    { "id": "rcd_tid", "navn": "RCD udløsetid ved IΔn", "enhed": "ms", "decimaler": 0, "parametre": [] },
+    { "id": "rcd_stroem", "navn": "RCD udløsestrøm", "enhed": "mA", "decimaler": 1, "parametre": ["IdN_mA"] },
+    { "id": "jordmodstand", "navn": "Jordmodstand R_A (TT)", "enhed": "Ω", "decimaler": 1, "parametre": ["IdN_A"], "jording": ["TT"] },
+    { "id": "zs", "navn": "Fejlsløjfeimpedans Z_s (TN)", "enhed": "Ω", "decimaler": 2, "parametre": ["Ia_A", "U0_V"], "jording": ["TN"] },
+    { "id": "ik", "navn": "Kortslutnings-/fejlstrøm I_k (TN)", "enhed": "A", "decimaler": 0, "parametre": ["Ia_A"], "jording": ["TN"] }
+  ],
+  "parametre": [
+    { "id": "IdN_mA", "navn": "RCD mærkeudløsestrøm IΔn", "enhed": "mA", "standard": 30 },
+    { "id": "IdN_A", "navn": "RCD mærkeudløsestrøm IΔn", "enhed": "A", "standard": 0.03 },
+    { "id": "Ia_A", "navn": "Strøm der giver udløsning inden for krævet tid (I_a)", "enhed": "A", "standard": null },
+    { "id": "U0_V", "navn": "Spænding fase–jord U_0", "enhed": "V", "standard": 230 }
+  ],
+  "graenser": [
+    {
+      "id": "isolation@1993", "maaling": "isolation", "regelsaet": "elinst-1993",
+      "gyldigFra": "1993-07-01", "gyldigTil": "2002-12-31",
+      "graense": { "type": "min", "vaerdi": 0.5 },
+      "beskrivelse": "≥ 0,5 MΩ ved 500 V d.c. (kredse til og med 500 V)",
+      "kilder": [{ "dokument": "EI1993", "henvisning": "612.3, tabel 61 A", "side": 221 }]
+    },
+    {
+      "id": "isolation@2001", "maaling": "isolation", "regelsaet": "afsnit6-2001",
+      "gyldigFra": "2001-07-01", "gyldigTil": "2019-06-30",
+      "graense": { "type": "min", "vaerdi": 0.5 },
+      "beskrivelse": "≥ 0,5 MΩ ved 500 V d.c. (kredse til og med 500 V)",
+      "kilder": [{ "dokument": "AFS6", "henvisning": "612.3, tabel 61 A", "side": 250 }]
+    },
+    {
+      "id": "isolation@2017", "maaling": "isolation", "regelsaet": "bek1082-2016",
+      "gyldigFra": "2017-07-01", "gyldigTil": null,
+      "graense": { "type": "min", "vaerdi": 1.0 },
+      "beskrivelse": "≥ 1 MΩ ved 500 V d.c. (kredse til og med 500 V)",
+      "kilder": [{ "dokument": "DS60364", "henvisning": "DS/HD 60364-6, 6.4.3.3, tabel 6.1", "side": 515 }]
+    },
+    {
+      "id": "rcd_tid@altid", "maaling": "rcd_tid", "regelsaet": null,
+      "gyldigFra": null, "gyldigTil": null,
+      "graense": { "type": "max", "vaerdi": 300 },
+      "beskrivelse": "Udløser senest 300 ms ved prøvestrøm = IΔn",
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.1 punkt (6)", "side": 34 }]
+    },
+    {
+      "id": "rcd_stroem@altid", "maaling": "rcd_stroem", "regelsaet": null,
+      "gyldigFra": null, "gyldigTil": null,
+      "graense": { "type": "maxParam", "param": "IdN_mA" },
+      "beskrivelse": "Udløsestrøm ≤ IΔn (RCD skal udløse ved en prøvestrøm lig mærkeudløsestrømmen)",
+      "kilder": [{ "dokument": "HB", "henvisning": "8.5.1 punkt (6)", "side": 34 }],
+      "noter": "Afledt af punkt (6): når RCD'en skal udløse ved IΔn, må den målte udløsestrøm ikke være større end IΔn."
+    },
+    {
+      "id": "jordmodstand@1993", "maaling": "jordmodstand", "regelsaet": "elinst-1993",
+      "gyldigFra": "1993-07-01", "gyldigTil": "2002-12-31", "jording": ["TT"],
+      "graense": { "type": "maxBroek", "taeller": 50, "naevner": "IdN_A" },
+      "beskrivelse": "R_A × IΔn ≤ 50 V",
+      "kilder": [{ "dokument": "EI1993", "henvisning": "413.1.4.2", "side": 85 }]
+    },
+    {
+      "id": "jordmodstand@2001", "maaling": "jordmodstand", "regelsaet": "afsnit6-2001",
+      "gyldigFra": "2001-07-01", "gyldigTil": "2019-06-30", "jording": ["TT"],
+      "graense": { "type": "maxBroek", "taeller": 50, "naevner": "IdN_A" },
+      "beskrivelse": "R_A × IΔn ≤ 50 V",
+      "kilder": [{ "dokument": "AFS6", "henvisning": "413.1.4.2", "side": 63 }]
+    },
+    {
+      "id": "jordmodstand@2017", "maaling": "jordmodstand", "regelsaet": "bek1082-2016",
+      "gyldigFra": "2017-07-01", "gyldigTil": null, "jording": ["TT"],
+      "graense": { "type": "maxBroek", "taeller": 50, "naevner": "IdN_A" },
+      "beskrivelse": "R_A × IΔn ≤ 50 V",
+      "kilder": [{ "dokument": "DS60364", "henvisning": "DS/HD 60364-4-41, 411.5.3", "side": 89 }]
+    },
+    {
+      "id": "zs@1993", "maaling": "zs", "regelsaet": "elinst-1993",
+      "gyldigFra": "1993-07-01", "gyldigTil": "2002-12-31", "jording": ["TN"],
+      "graense": { "type": "maxBroek", "taeller": "U0_V", "naevner": "Ia_A" },
+      "beskrivelse": "Z_s × I_a ≤ U_0",
+      "kilder": [{ "dokument": "EI1993", "henvisning": "413.1.3.3", "side": 82 }]
+    },
+    {
+      "id": "zs@2001", "maaling": "zs", "regelsaet": "afsnit6-2001",
+      "gyldigFra": "2001-07-01", "gyldigTil": "2019-06-30", "jording": ["TN"],
+      "graense": { "type": "maxBroek", "taeller": "U0_V", "naevner": "Ia_A" },
+      "beskrivelse": "Z_s × I_a ≤ U_0",
+      "kilder": [{ "dokument": "AFS6", "henvisning": "413.1.3.3", "side": 61 }]
+    },
+    {
+      "id": "zs@2017", "maaling": "zs", "regelsaet": "bek1082-2016",
+      "gyldigFra": "2017-07-01", "gyldigTil": null, "jording": ["TN"],
+      "graense": { "type": "maxBroek", "taeller": "U0_V", "naevner": "Ia_A" },
+      "beskrivelse": "Z_s × I_a ≤ U_0",
+      "kilder": [{ "dokument": "DS60364", "henvisning": "DS/HD 60364-4-41, 411.4.4", "side": 88 }]
+    },
+    {
+      "id": "ik@1993", "maaling": "ik", "regelsaet": "elinst-1993",
+      "gyldigFra": "1993-07-01", "gyldigTil": "2002-12-31", "jording": ["TN"],
+      "graense": { "type": "minParam", "param": "Ia_A" },
+      "beskrivelse": "I_k ≥ I_a (samme betingelse som Z_s × I_a ≤ U_0)",
+      "kilder": [{ "dokument": "EI1993", "henvisning": "413.1.3.3", "side": 82 }]
+    },
+    {
+      "id": "ik@2001", "maaling": "ik", "regelsaet": "afsnit6-2001",
+      "gyldigFra": "2001-07-01", "gyldigTil": "2019-06-30", "jording": ["TN"],
+      "graense": { "type": "minParam", "param": "Ia_A" },
+      "beskrivelse": "I_k ≥ I_a (samme betingelse som Z_s × I_a ≤ U_0)",
+      "kilder": [{ "dokument": "AFS6", "henvisning": "413.1.3.3", "side": 61 }]
+    },
+    {
+      "id": "ik@2017", "maaling": "ik", "regelsaet": "bek1082-2016",
+      "gyldigFra": "2017-07-01", "gyldigTil": null, "jording": ["TN"],
+      "graense": { "type": "minParam", "param": "Ia_A" },
+      "beskrivelse": "I_k ≥ I_a (samme betingelse som Z_s × I_a ≤ U_0)",
+      "kilder": [{ "dokument": "DS60364", "henvisning": "DS/HD 60364-4-41, 411.4.4", "side": 88 }]
+    }
+  ]
+}
